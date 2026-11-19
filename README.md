@@ -2,10 +2,10 @@
 FORCE VibeCoding Hackathon 2026
 
 Team members:
-Stefan-Catalin Craciun - Equinor ASA, "SME" The one with the problem
-Aashish Karki - Gokstad Akademiet - "Agentic Programmer"
-Victor Escobar - Equinor ASA - "Agentic Programmer"
-Ashley Russell - Equinor ASA - "Risk management, responsible AI"
+- Stefan-Catalin Craciun - Equinor ASA, "SME" The one with the problem
+- Aashish Karki - Gokstad Akademiet - "Agentic Programmer"
+- Victor Escobar - Equinor ASA - "Agentic Programmer"
+- Ashley Russell - Equinor ASA - "Risk management, responsible AI"
 
 Objective:
 Pore pressure prognosis is a key subsurface task that happens prior to the drilling of a well.  The pore pressure prognosis provides the safe drilling window, mud weights, and the expected fracture gradient.  This in result determines capital expenditures on mud and completions design (casing shoes, blow out preventors, etc).  While the current process is well-accepted in operator workflows, we continue to have incidents as a result of not correcting predicting the safe drilling window.  These incidents include kicks, mud losses, and can in some cases be severe resulting in loss of well control, pumping of seawater, or well abandonment.  In the worst case scenario failure to control the well can result in damage to drilling rig, environment, and harm to people.  Due to this worst case scenario, a fully automated pore pressure prediction is not advised, and we aim in this hackathon to provide extreme transparency in any data or agentic decision making.
