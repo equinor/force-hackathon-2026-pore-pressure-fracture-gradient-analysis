@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Pore Pressure and Fracture Gradient Analysis logo</title>
+  <desc id="desc">A depth versus pressure plot showing a pore pressure curve and a fracture gradient curve with uncertainty bands and the safe drilling window between them.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16324F"/>
+      <stop offset="1" stop-color="#0A1A2B"/>
+    </linearGradient>
+    <linearGradient id="window" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2EC4B6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#2EC4B6" stop-opacity="0.15"/>
+    </linearGradient>
+    <clipPath id="plot">
+      <rect x="52" y="52" width="152" height="152"/>
+    </clipPath>
+  </defs>
+
+  <rect x="8" y="8" width="240" height="240" rx="44" fill="url(#bg)"/>
+
+  <g stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1">
+    <line x1="52" y1="90" x2="204" y2="90"/>
+    <line x1="52" y1="128" x2="204" y2="128"/>
+    <line x1="52" y1="166" x2="204" y2="166"/>
+  </g>
+
+  <g clip-path="url(#plot)">
+    <path d="M74 52 C82 108 102 150 124 204 L196 204 C166 150 134 108 120 52 Z" fill="url(#window)"/>
+
+    <path d="M74 52 C82 108 102 150 124 204" fill="none" stroke="#F4A259" stroke-opacity="0.35" stroke-width="16" stroke-linecap="round"/>
+    <path d="M120 52 C134 108 166 150 196 204" fill="none" stroke="#E4572E" stroke-opacity="0.35" stroke-width="16" stroke-linecap="round"/>
+
+    <path d="M74 52 C82 108 102 150 124 204" fill="none" stroke="#F4A259" stroke-width="5" stroke-linecap="round"/>
+    <path d="M120 52 C134 108 166 150 196 204" fill="none" stroke="#E4572E" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <g stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" fill="none">
+    <line x1="52" y1="52" x2="52" y2="204"/>
+    <line x1="52" y1="204" x2="204" y2="204"/>
+  </g>
+
+  <g fill="#FFFFFF">
+    <path d="M52 40 L45 54 L59 54 Z"/>
+    <path d="M216 204 L202 197 L202 211 Z"/>
+  </g>
+</svg>
