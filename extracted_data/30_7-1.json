@@ -1,0 +1,4323 @@
+{
+  "meta": {
+    "well": "30/7-1",
+    "well_name_variants": [
+      "30/7-1",
+      "30/7-1X",
+      "30/7-1A",
+      "30-07-01",
+      "UWI 6567"
+    ],
+    "decision_ref": [
+      "D20"
+    ],
+    "decision_source_files": [
+      "30_7-1_30-07-01_PB-706-0373.PDF",
+      "30_7-1_30-07-01_PB-707-1586.PDF",
+      "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+      "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+      "30_7-1_6567DEV.TXT",
+      "30_7-1_6567.REP"
+    ],
+    "country": "Norway",
+    "block": "30/7",
+    "licence": "PL040",
+    "operator": "Norsk Hydro a.s",
+    "well_type": "Exploration (EXP)",
+    "status": "Junked and abandoned (JA)",
+    "document": "Final Well Report, well 30/7-1 (Norsk Hydro a.s)",
+    "doc_id": "R-001698",
+    "conventions": {
+      "depth_reference": "MD m RKB unless stated; TVD not reported (near-vertical well)",
+      "decision_ref": [
+        "D26"
+      ],
+      "decision_source_files": [
+        "30_7-1_30-07-01_PB-706-0373.PDF",
+        "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+        "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+      ],
+      "units": "Values kept as printed (sp.gr./g/cc, ppg, psi, bbl, ft only where printed)",
+      "null": "null = not found in any source",
+      "pdf_page": "1-based PDF page (= JSON page_no + 1)",
+      "source_ids": "S# ids fixed from inventory; in text written as S# [file name]"
+    },
+    "extraction_method": "JSON OCR companions read first; PDF pages rendered with PyMuPDF where OCR was weak (S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_pages 38/39/44, S2 [30_7-1_30-07-01_PB-707-1586.PDF] pdf_pages 16-19); all 21 sheets of both HQPD workbooks read and compared with CSVs; TIF viewed and exported at native resolution; DEV/QC/REP parsed as text.",
+    "decisions_note": "29 decisions logged in data_quality.decisions_log (D1-D29); fields affected carry decision_ref + decision_source_files.",
+    "source_files": [
+      {
+        "id": "S1",
+        "role": "Final well report (Norsk Hydro R-001698)",
+        "type": "PDF+JSON OCR",
+        "path": "data\\2026-11-19_aruss@equinor.com_444592424\\2026-11-19_aruss@equinor.com_444592424\\30_7-1\\WELL\\30_7-1_30-07-01_PB-706-0373.PDF",
+        "file_name": "30_7-1_30-07-01_PB-706-0373.PDF",
+        "file_also": "30_7-1_30-07-01_PB-706-0373.JSON"
+      },
+      {
+        "id": "S2",
+        "role": "Milchem drilling fluids well summary / daily mud reports",
+        "type": "PDF+JSON OCR",
+        "path": "data\\2026-11-19_aruss@equinor.com_444592424\\2026-11-19_aruss@equinor.com_444592424\\30_7-1\\DRILLING\\30_7-1_30-07-01_PB-707-1586.PDF",
+        "file_name": "30_7-1_30-07-01_PB-707-1586.PDF",
+        "file_also": "30_7-1_30-07-01_PB-707-1586.JSON"
+      },
+      {
+        "id": "S3",
+        "role": "HQPD database workbook (converted units)",
+        "type": "XLSX+CSV",
+        "path": "data\\2026-11-19_aruss@equinor.com_444592424\\2026-11-19_aruss@equinor.com_444592424\\30_7-1\\TEST_FLUID_AND_PRESSURE\\30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+        "file_name": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+        "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV"
+      },
+      {
+        "id": "S4",
+        "role": "HQPD database workbook (original units)",
+        "type": "XLSX+CSV",
+        "path": "data\\2026-11-19_aruss@equinor.com_444592424\\2026-11-19_aruss@equinor.com_444592424\\30_7-1\\TEST_FLUID_AND_PRESSURE\\30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+        "file_name": "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+        "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_2.CSV"
+      },
+      {
+        "id": "S5",
+        "role": "Pre-drill estimate plot: anticipated mud weights and frac pressures",
+        "type": "TIF",
+        "path": "data\\2026-11-19_aruss@equinor.com_444592424\\2026-11-19_aruss@equinor.com_444592424\\30_7-1\\TEST_FLUID_AND_PRESSURE\\30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF",
+        "file_name": "30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF",
+        "file_also": null
+      },
+      {
+        "id": "S6",
+        "role": "Deviation survey (Totco)",
+        "type": "TXT",
+        "path": "data\\2026-11-19_aruss@equinor.com_1046852617\\2026-11-19_aruss@equinor.com_1046852617\\30_7-1\\WELL_PATH\\30_7-1_6567DEV.TXT",
+        "file_name": "30_7-1_6567DEV.TXT",
+        "file_also": null
+      },
+      {
+        "id": "S7",
+        "role": "Log compilation QC report",
+        "type": "QC",
+        "path": "data\\2026-11-19_aruss@equinor.com_444592424\\2026-11-19_aruss@equinor.com_444592424\\30_7-1\\WELL_LOG\\30_7-1_6567.QC",
+        "file_name": "30_7-1_6567.QC",
+        "file_also": null
+      },
+      {
+        "id": "S8",
+        "role": "Log processing report",
+        "type": "REP",
+        "path": "data\\2026-11-19_aruss@equinor.com_444592424\\2026-11-19_aruss@equinor.com_444592424\\30_7-1\\WELL_LOG\\30_7-1_6567.REP",
+        "file_name": "30_7-1_6567.REP",
+        "file_also": null
+      }
+    ],
+    "file_inventory": {
+      "note": "Byte-identical copies counted once (copies field). No LAS/ASC/DLIS files exist for this well.",
+      "files": [
+        {
+          "id": "S1",
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "folder": [
+            "WELL"
+          ],
+          "deliveries": [
+            "2026-11-19_aruss@equinor.com_444592424",
+            "Archive"
+          ],
+          "copies": 2,
+          "size": 9107484,
+          "md5": "97aa93cef6402eef9cc3b0d15ef4763b",
+          "paths": [
+            "data\\2026-11-19_aruss@equinor.com_444592424\\2026-11-19_aruss@equinor.com_444592424\\30_7-1\\WELL\\30_7-1_30-07-01_PB-706-0373.PDF",
+            "data\\Archive\\30_7-1\\WELL\\30_7-1_30-07-01_PB-706-0373.PDF"
+          ],
+          "companions": [
+            {
+              "file": "30_7-1_30-07-01_PB-706-0373.JSON",
+              "md5": "e99a674c92a0ac3bff1f5637dba91e88",
+              "size": 576872,
+              "copies": 2,
+              "paths": [
+                "data\\2026-11-19_aruss@equinor.com_444592424\\2026-11-19_aruss@equinor.com_444592424\\30_7-1\\WELL\\30_7-1_30-07-01_PB-706-0373.JSON",
+                "data\\Archive\\30_7-1\\WELL\\30_7-1_30-07-01_PB-706-0373.JSON"
+              ]
+            }
+          ],
+          "other_wells_identical": [],
+          "scanned": "JSON OCR read page by page (pages 1-53; pages 54-127 survey/navigation appendices skimmed); PDF pages 38, 39, 44 rendered with PyMuPDF to verify tables and Fig A2",
+          "decision_ref": [
+            "D1"
+          ],
+          "decision_source_files": [
+            "30_7-1_30-07-01_PB-706-0373.PDF",
+            "30_7-1_30-07-01_PB-706-0373.JSON"
+          ]
+        },
+        {
+          "id": "S2",
+          "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+          "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+          "folder": [
+            "DRILLING"
+          ],
+          "deliveries": [
+            "2026-11-19_aruss@equinor.com_444592424"
+          ],
+          "copies": 1,
+          "size": 2718404,
+          "md5": "77697778aec907ea67e79f4b15ee8814",
+          "paths": [
+            "data\\2026-11-19_aruss@equinor.com_444592424\\2026-11-19_aruss@equinor.com_444592424\\30_7-1\\DRILLING\\30_7-1_30-07-01_PB-707-1586.PDF"
+          ],
+          "companions": [
+            {
+              "file": "30_7-1_30-07-01_PB-707-1586.JSON",
+              "md5": "215b25c646e75cc84400d24cce306a88",
+              "size": 113207,
+              "copies": 1,
+              "paths": [
+                "data\\2026-11-19_aruss@equinor.com_444592424\\2026-11-19_aruss@equinor.com_444592424\\30_7-1\\DRILLING\\30_7-1_30-07-01_PB-707-1586.JSON"
+              ]
+            }
+          ],
+          "other_wells_identical": [],
+          "scanned": "JSON OCR read all 19 pages; handwritten pages 16-19 rendered with PyMuPDF and read visually"
+        },
+        {
+          "id": "S3",
+          "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+          "folder": [
+            "TEST_FLUID_AND_PRESSURE"
+          ],
+          "deliveries": [
+            "2026-11-19_aruss@equinor.com_444592424"
+          ],
+          "copies": 1,
+          "size": 67155,
+          "md5": "d72e3ec17fc20e6879899b948878bbf6",
+          "paths": [
+            "data\\2026-11-19_aruss@equinor.com_444592424\\2026-11-19_aruss@equinor.com_444592424\\30_7-1\\TEST_FLUID_AND_PRESSURE\\30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX"
+          ],
+          "companions": [
+            {
+              "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+              "md5": "fc2a651501e059c1421dda12e66e31f6",
+              "size": 91493,
+              "copies": 1,
+              "paths": [
+                "data\\2026-11-19_aruss@equinor.com_444592424\\2026-11-19_aruss@equinor.com_444592424\\30_7-1\\TEST_FLUID_AND_PRESSURE\\30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV"
+              ]
+            }
+          ],
+          "other_wells_identical": [],
+          "scanned": "All 21 sheets read (6 data sheets + 15 REF_ lookup sheets); CSV companion compared",
+          "sheet_count": 21,
+          "sheets": [
+            {
+              "sheet_number": 1,
+              "sheet": "INFORMATION"
+            },
+            {
+              "sheet_number": 2,
+              "sheet": "CASING_POINTS"
+            },
+            {
+              "sheet_number": 3,
+              "sheet": "LOST_CIRCULATION"
+            },
+            {
+              "sheet_number": 4,
+              "sheet": "MUD_WEIGHT"
+            },
+            {
+              "sheet_number": 5,
+              "sheet": "PP_FG_OG"
+            },
+            {
+              "sheet_number": 6,
+              "sheet": "WELL_HEADER"
+            },
+            {
+              "sheet_number": 7,
+              "sheet": "REF_CASE_SIZE"
+            },
+            {
+              "sheet_number": 8,
+              "sheet": "REF_DATA_SOURCE"
+            },
+            {
+              "sheet_number": 9,
+              "sheet": "REF_LITH_HORIZON"
+            },
+            {
+              "sheet_number": 10,
+              "sheet": "REF_LOT_FIT_MINIFRAC"
+            },
+            {
+              "sheet_number": 11,
+              "sheet": "REF_MUD_TYPE"
+            },
+            {
+              "sheet_number": 12,
+              "sheet": "REF_OPERATING_COMPANIES"
+            },
+            {
+              "sheet_number": 13,
+              "sheet": "REF_PP_METHOD"
+            },
+            {
+              "sheet_number": 14,
+              "sheet": "REF_PPFGOG_TYPE"
+            },
+            {
+              "sheet_number": 15,
+              "sheet": "REF_RFT_LOG_TYPES"
+            },
+            {
+              "sheet_number": 16,
+              "sheet": "REF_RFT_OPTICAL_FLUID_ANALYSER"
+            },
+            {
+              "sheet_number": 17,
+              "sheet": "REF_RFT_PERM_COMMENT_ASC"
+            },
+            {
+              "sheet_number": 18,
+              "sheet": "REF_RFT_PERM_COMMENT_DIG"
+            },
+            {
+              "sheet_number": 19,
+              "sheet": "REF_RFT_PRESSURE"
+            },
+            {
+              "sheet_number": 20,
+              "sheet": "REF_SERVICE_CONTRACTORS"
+            },
+            {
+              "sheet_number": 21,
+              "sheet": "REF_UNITS"
+            }
+          ],
+          "decision_ref": [
+            "D2"
+          ],
+          "decision_source_files": [
+            "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+            "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+            "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+            "30_7-1_FM_PRESS_COMPUTED_HQPD_2.CSV"
+          ]
+        },
+        {
+          "id": "S4",
+          "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+          "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_2.CSV",
+          "folder": [
+            "TEST_FLUID_AND_PRESSURE"
+          ],
+          "deliveries": [
+            "2026-11-19_aruss@equinor.com_444592424"
+          ],
+          "copies": 1,
+          "size": 66811,
+          "md5": "d059c5502749a7b438ea180f08990e95",
+          "paths": [
+            "data\\2026-11-19_aruss@equinor.com_444592424\\2026-11-19_aruss@equinor.com_444592424\\30_7-1\\TEST_FLUID_AND_PRESSURE\\30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+          ],
+          "companions": [
+            {
+              "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_2.CSV",
+              "md5": "ea7c93580505441743b499eea7930ae8",
+              "size": 91564,
+              "copies": 1,
+              "paths": [
+                "data\\2026-11-19_aruss@equinor.com_444592424\\2026-11-19_aruss@equinor.com_444592424\\30_7-1\\TEST_FLUID_AND_PRESSURE\\30_7-1_FM_PRESS_COMPUTED_HQPD_2.CSV"
+              ]
+            }
+          ],
+          "other_wells_identical": [],
+          "scanned": "All 21 sheets compared with HQPD_1 (identical data); CSV companion compared",
+          "sheet_count": 21,
+          "sheets": [
+            {
+              "sheet_number": 1,
+              "sheet": "INFORMATION"
+            },
+            {
+              "sheet_number": 2,
+              "sheet": "CASING_POINTS"
+            },
+            {
+              "sheet_number": 3,
+              "sheet": "LOST_CIRCULATION"
+            },
+            {
+              "sheet_number": 4,
+              "sheet": "MUD_WEIGHT"
+            },
+            {
+              "sheet_number": 5,
+              "sheet": "PP_FG_OG"
+            },
+            {
+              "sheet_number": 6,
+              "sheet": "WELL_HEADER"
+            },
+            {
+              "sheet_number": 7,
+              "sheet": "REF_CASE_SIZE"
+            },
+            {
+              "sheet_number": 8,
+              "sheet": "REF_DATA_SOURCE"
+            },
+            {
+              "sheet_number": 9,
+              "sheet": "REF_LITH_HORIZON"
+            },
+            {
+              "sheet_number": 10,
+              "sheet": "REF_LOT_FIT_MINIFRAC"
+            },
+            {
+              "sheet_number": 11,
+              "sheet": "REF_MUD_TYPE"
+            },
+            {
+              "sheet_number": 12,
+              "sheet": "REF_OPERATING_COMPANIES"
+            },
+            {
+              "sheet_number": 13,
+              "sheet": "REF_PP_METHOD"
+            },
+            {
+              "sheet_number": 14,
+              "sheet": "REF_PPFGOG_TYPE"
+            },
+            {
+              "sheet_number": 15,
+              "sheet": "REF_RFT_LOG_TYPES"
+            },
+            {
+              "sheet_number": 16,
+              "sheet": "REF_RFT_OPTICAL_FLUID_ANALYSER"
+            },
+            {
+              "sheet_number": 17,
+              "sheet": "REF_RFT_PERM_COMMENT_ASC"
+            },
+            {
+              "sheet_number": 18,
+              "sheet": "REF_RFT_PERM_COMMENT_DIG"
+            },
+            {
+              "sheet_number": 19,
+              "sheet": "REF_RFT_PRESSURE"
+            },
+            {
+              "sheet_number": 20,
+              "sheet": "REF_SERVICE_CONTRACTORS"
+            },
+            {
+              "sheet_number": 21,
+              "sheet": "REF_UNITS"
+            }
+          ],
+          "decision_ref": [
+            "D2"
+          ],
+          "decision_source_files": [
+            "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+            "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+            "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+            "30_7-1_FM_PRESS_COMPUTED_HQPD_2.CSV"
+          ]
+        },
+        {
+          "id": "S5",
+          "file": "30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF",
+          "file_also": null,
+          "folder": [
+            "TEST_FLUID_AND_PRESSURE"
+          ],
+          "deliveries": [
+            "2026-11-19_aruss@equinor.com_444592424"
+          ],
+          "copies": 1,
+          "size": 574622,
+          "md5": "df895c5ee9cc4d1b08468fd28f69f944",
+          "paths": [
+            "data\\2026-11-19_aruss@equinor.com_444592424\\2026-11-19_aruss@equinor.com_444592424\\30_7-1\\TEST_FLUID_AND_PRESSURE\\30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF"
+          ],
+          "companions": [],
+          "other_wells_identical": [],
+          "scanned": "Converted to PNG at native resolution (1655x2771) and viewed"
+        },
+        {
+          "id": "S6",
+          "file": "30_7-1_6567DEV.TXT",
+          "file_also": null,
+          "folder": [
+            "WELL_PATH"
+          ],
+          "deliveries": [
+            "2026-11-19_aruss@equinor.com_1046852617"
+          ],
+          "copies": 1,
+          "size": 651,
+          "md5": "39280c2e844647d638663761e1552f5c",
+          "paths": [
+            "data\\2026-11-19_aruss@equinor.com_1046852617\\2026-11-19_aruss@equinor.com_1046852617\\30_7-1\\WELL_PATH\\30_7-1_6567DEV.TXT"
+          ],
+          "companions": [],
+          "other_wells_identical": [],
+          "scanned": "Parsed as text (6 Totco stations)"
+        },
+        {
+          "id": "S7",
+          "file": "30_7-1_6567.QC",
+          "file_also": null,
+          "folder": [
+            "WELL_LOG"
+          ],
+          "deliveries": [
+            "2026-11-19_aruss@equinor.com_444592424"
+          ],
+          "copies": 1,
+          "size": 6057,
+          "md5": "3bd523a69b80b0d126abf7b0192f68bd",
+          "paths": [
+            "data\\2026-11-19_aruss@equinor.com_444592424\\2026-11-19_aruss@equinor.com_444592424\\30_7-1\\WELL_LOG\\30_7-1_6567.QC"
+          ],
+          "companions": [],
+          "other_wells_identical": [],
+          "scanned": "Parsed as text (NPD log QC report, all steps NULL)"
+        },
+        {
+          "id": "S8",
+          "file": "30_7-1_6567.REP",
+          "file_also": null,
+          "folder": [
+            "WELL_LOG"
+          ],
+          "deliveries": [
+            "2026-11-19_aruss@equinor.com_444592424"
+          ],
+          "copies": 1,
+          "size": 2341,
+          "md5": "e87d43a7e7caf30f329bc24450215d13",
+          "paths": [
+            "data\\2026-11-19_aruss@equinor.com_444592424\\2026-11-19_aruss@equinor.com_444592424\\30_7-1\\WELL_LOG\\30_7-1_6567.REP"
+          ],
+          "companions": [],
+          "other_wells_identical": [],
+          "scanned": "Parsed as text (log processing report: no logs run)"
+        }
+      ]
+    }
+  },
+  "well_design": {
+    "rkb_to_msl_m": 23,
+    "rkb_to_msl_sources": [
+      {
+        "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+        "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+        "source_id": "S1",
+        "pdf_page": 7,
+        "printed_page": "v",
+        "section": "Table 1",
+        "what": "RKB elevation (to MSL) 23 m"
+      },
+      {
+        "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+        "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+        "source_id": "S1",
+        "pdf_page": 44,
+        "printed_page": null,
+        "section": "Fig A2 Drilling progress",
+        "what": "RKB to MSL: 23m"
+      }
+    ],
+    "decision_ref": [
+      "D3"
+    ],
+    "decision_source_files": [
+      "30_7-1_30-07-01_PB-706-0373.PDF",
+      "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+      "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+    ],
+    "water_depth_m": 110,
+    "water_depth_sources": [
+      {
+        "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+        "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+        "source_id": "S1",
+        "pdf_page": 7,
+        "printed_page": "v",
+        "section": "Table 1"
+      },
+      {
+        "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+        "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+        "source_id": "S1",
+        "pdf_page": 11,
+        "printed_page": "1",
+        "section": "1. General / water depth"
+      },
+      {
+        "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+        "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+        "source_id": "S1",
+        "pdf_page": 43,
+        "printed_page": null,
+        "section": "Fig A1"
+      },
+      {
+        "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+        "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+        "source_id": "S1",
+        "pdf_page": 44,
+        "printed_page": null,
+        "section": "Fig A2"
+      }
+    ],
+    "water_depth_decision_ref": [
+      "D4"
+    ],
+    "water_depth_decision_source_files": [
+      "30_7-1_30-07-01_PB-706-0373.PDF",
+      "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+      "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+    ],
+    "seabed_m_rkb": 133,
+    "seabed_sources": [
+      {
+        "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+        "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+        "source_id": "S1",
+        "pdf_page": 26,
+        "printed_page": "16",
+        "section": "Diary July 3, 1975",
+        "what": "RKB to seabed 133 m"
+      },
+      {
+        "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+        "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+        "source_id": "S1",
+        "pdf_page": 47,
+        "printed_page": null,
+        "section": "Fig A5 abandonment",
+        "what": "seabed 132 m RKB"
+      }
+    ],
+    "total_depth": {
+      "md_m": 1007,
+      "tvd_m": null,
+      "reference": "m RKB",
+      "sources": [
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 4,
+          "printed_page": "ii",
+          "section": "Summary"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 7,
+          "printed_page": "v",
+          "section": "Table 1"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 17,
+          "printed_page": "7",
+          "section": "4.1 Summary"
+        },
+        {
+          "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+          "source_id": "S3",
+          "sheet": "WELL_HEADER",
+          "sheet_number": 6,
+          "sheet_count": 21,
+          "section": "HQPD sheet WELL_HEADER",
+          "what": "TD MD RKB 1007"
+        }
+      ],
+      "other_sources": [
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 38,
+          "printed_page": "28",
+          "section": "Table A.6 Bit record",
+          "what": "bit 6 out at 1006 m"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+          "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+          "source_id": "S2",
+          "pdf_page": 7,
+          "printed_page": null,
+          "section": "Daily activity 22/7",
+          "what": "drill to 991 m"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+          "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+          "source_id": "S2",
+          "pdf_page": 2,
+          "printed_page": null,
+          "section": "Well summary",
+          "what": "TOTAL DEPTH 1371 FEET"
+        }
+      ],
+      "decision_ref": [
+        "D7",
+        "D25"
+      ],
+      "decision_source_files": [
+        "30_7-1_30-07-01_PB-706-0373.PDF",
+        "30_7-1_30-07-01_PB-707-1586.PDF",
+        "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+        "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+        "30_7-1_6567DEV.TXT",
+        "30_7-1_30-07-01_PB-706-0373.JSON"
+      ]
+    },
+    "hole_sizes": [
+      {
+        "size_in": "36",
+        "from_m": 133,
+        "to_m": 197,
+        "fluid": "sea water, returns to seafloor; 450 bbl viscous mud",
+        "sources": [
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 7,
+            "printed_page": "v",
+            "section": "Table 1"
+          },
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 36,
+            "printed_page": "26",
+            "section": "6.3 Mud"
+          }
+        ]
+      },
+      {
+        "size_in": "26",
+        "from_m": 197,
+        "to_m": 346,
+        "alt_to_m": [
+          345,
+          345.5
+        ],
+        "fluid": "sea water, displaced with 1.06 sp.gr. mud before 20\" casing",
+        "sources": [
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 7,
+            "printed_page": "v",
+            "section": "Table 1"
+          },
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 17,
+            "printed_page": "7",
+            "section": "4.1 Summary"
+          },
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 28,
+            "printed_page": "18",
+            "section": "Diary July 11"
+          },
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 36,
+            "printed_page": "26",
+            "section": "6.3 Mud"
+          }
+        ]
+      },
+      {
+        "size_in": "17 1/2",
+        "from_m": 346,
+        "to_m": 1007,
+        "fluid": "sea water and gel mud",
+        "sources": [
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 7,
+            "printed_page": "v",
+            "section": "Table 1"
+          },
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 37,
+            "printed_page": "27",
+            "section": "6.3 Mud"
+          }
+        ]
+      }
+    ],
+    "hole_sizes_decision_ref": [
+      "D9"
+    ],
+    "hole_sizes_decision_source_files": [
+      "30_7-1_30-07-01_PB-706-0373.PDF",
+      "30_7-1_6567DEV.TXT"
+    ],
+    "casing_and_liners": [
+      {
+        "size_in": "30",
+        "grade": "grade 2",
+        "weight": "310 lbs/ft",
+        "shoe_md_m": 188,
+        "shoe_tvd_m": null,
+        "liner": false,
+        "cement": "950 sks class G 15 ppg",
+        "sources": [
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 7,
+            "printed_page": "v",
+            "section": "Table 1"
+          },
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 17,
+            "printed_page": "7",
+            "section": "4.1 Summary"
+          },
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 27,
+            "printed_page": "17",
+            "section": "Diary July 5"
+          },
+          {
+            "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+            "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+            "source_id": "S3",
+            "sheet": "CASING_POINTS",
+            "sheet_number": 2,
+            "sheet_count": 21,
+            "section": "HQPD sheet CASING_POINTS",
+            "what": "30\" at 188 m MD RKB"
+          }
+        ],
+        "other_sources": [
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 36,
+            "printed_page": "26",
+            "section": "6.1 Casing table",
+            "what": "setting depth 180 m"
+          }
+        ],
+        "decision_ref": [
+          "D8"
+        ],
+        "decision_source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+        ]
+      },
+      {
+        "size_in": "20",
+        "grade": "X-52",
+        "weight": "94 lbs/ft",
+        "shoe_md_m": 340,
+        "shoe_tvd_m": null,
+        "liner": false,
+        "cement": "500 sks class G +12% gel +0.4% HR-7, tail 1100 sks +2% CaCl2, full returns",
+        "sources": [
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 7,
+            "printed_page": "v",
+            "section": "Table 1"
+          },
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 28,
+            "printed_page": "18",
+            "section": "Diary July 13"
+          },
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 36,
+            "printed_page": "26",
+            "section": "6.1 Casing table"
+          },
+          {
+            "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+            "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+            "source_id": "S3",
+            "sheet": "CASING_POINTS",
+            "sheet_number": 2,
+            "sheet_count": 21,
+            "section": "HQPD sheet CASING_POINTS",
+            "what": "20\" at 340 m MD RKB"
+          }
+        ]
+      },
+      {
+        "size_in": "13 3/8",
+        "planned": true,
+        "shoe_md_m": null,
+        "note": "Planned; not run - pipe stuck at 420 m while POOH to run 13 3/8\" casing",
+        "sources": [
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 17,
+            "printed_page": "7",
+            "section": "4.1 Summary"
+          }
+        ]
+      }
+    ],
+    "casing_cross_check": {
+      "result": "HQPD CASING_POINTS (30\" 188 m, 20\" 340 m MD RKB, TVD blank) agree with report Table 1; report casing table 6.1 gives 180 m for 30\" (typo)",
+      "sources": [
+        {
+          "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+          "source_id": "S3",
+          "sheet": "CASING_POINTS",
+          "sheet_number": 2,
+          "sheet_count": 21,
+          "section": "HQPD sheet CASING_POINTS"
+        },
+        {
+          "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+          "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_2.CSV",
+          "source_id": "S4",
+          "sheet": "CASING_POINTS",
+          "sheet_number": 2,
+          "sheet_count": 21,
+          "section": "HQPD sheet CASING_POINTS"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 36,
+          "printed_page": "26",
+          "section": "6.1"
+        }
+      ],
+      "decision_ref": [
+        "D8"
+      ],
+      "decision_source_files": [
+        "30_7-1_30-07-01_PB-706-0373.PDF",
+        "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+        "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+      ]
+    },
+    "wellhead_bop": {
+      "value": "18 3/4\" 10,000 psi BOP, CIW wellhead",
+      "source": {
+        "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+        "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+        "source_id": "S1",
+        "pdf_page": 36,
+        "printed_page": "26",
+        "section": "6.1"
+      }
+    },
+    "deviation": {
+      "type": "vertical (Totco single shots)",
+      "max_inclination": "3/4 deg at 346 m RKB",
+      "stations": [
+        {
+          "md_m": 197,
+          "incl_deg": "0"
+        },
+        {
+          "md_m": 346,
+          "incl_deg": "3/4"
+        },
+        {
+          "md_m": 405,
+          "incl_deg": "1/4"
+        },
+        {
+          "md_m": 472,
+          "incl_deg": "0"
+        },
+        {
+          "md_m": 688,
+          "incl_deg": "0"
+        },
+        {
+          "md_m": 894,
+          "incl_deg": "1/4"
+        }
+      ],
+      "sources": [
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 21,
+          "printed_page": "11",
+          "section": "Table A.4 Totco survey"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 19,
+          "printed_page": "9",
+          "section": "Deviation"
+        },
+        {
+          "file": "30_7-1_6567DEV.TXT",
+          "file_also": null,
+          "source_id": "S6",
+          "section": "deviation file",
+          "what": "same stations, MeasTVD 0, UTM N 6706648.06 E 446491.8"
+        }
+      ],
+      "decision_ref": [
+        "D29",
+        "D25"
+      ],
+      "decision_source_files": [
+        "30_7-1_30-07-01_PB-706-0373.PDF",
+        "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+        "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+        "30_7-1_6567DEV.TXT"
+      ]
+    },
+    "location": {
+      "lat": "60 29' 27,59\" N",
+      "lon": "02 01' 34,49\" E",
+      "utm": "N 6706648.06 E 446491.8 (DEV.TXT)",
+      "sources": [
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 44,
+          "printed_page": null,
+          "section": "Fig A2"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 43,
+          "printed_page": null,
+          "section": "Fig A1"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 15,
+          "printed_page": null,
+          "section": "Location"
+        },
+        {
+          "file": "30_7-1_6567DEV.TXT",
+          "file_also": null,
+          "source_id": "S6",
+          "section": "header"
+        }
+      ],
+      "other_sources": [
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 7,
+          "printed_page": "v",
+          "section": "Table 1",
+          "what": "02 01' 34,59\" E"
+        },
+        {
+          "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+          "source_id": "S3",
+          "sheet": "WELL_HEADER",
+          "sheet_number": 6,
+          "sheet_count": 21,
+          "section": "HQPD sheet WELL_HEADER",
+          "what": "60.49111111 / 2.02611111"
+        }
+      ],
+      "decision_ref": [
+        "D21"
+      ],
+      "decision_source_files": [
+        "30_7-1_30-07-01_PB-706-0373.PDF",
+        "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+        "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+        "30_7-1_6567DEV.TXT"
+      ]
+    },
+    "rig": {
+      "name": "Polyglomar Driller",
+      "type": "semi-submersible",
+      "contractor": "Rasmussen Global Marine Ltd",
+      "sources": [
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 7,
+          "printed_page": "v",
+          "section": "Table 1"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 4,
+          "printed_page": "ii",
+          "section": "Summary"
+        },
+        {
+          "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+          "source_id": "S3",
+          "sheet": "WELL_HEADER",
+          "sheet_number": 6,
+          "sheet_count": 21,
+          "section": "HQPD sheet WELL_HEADER",
+          "what": "POLYGLOMAR DRILL"
+        }
+      ]
+    },
+    "dates": {
+      "spud": "1975-07-04",
+      "first_spud_attempt": "1975-07-03 2400 hrs (template tilted)",
+      "re_spud": "1975-07-05 0500 hrs (rig moved 50 ft east)",
+      "td_reached": "1975-07-23",
+      "abandoned": "1975-08-05",
+      "days_on_location": "37 days 22 hours",
+      "sources": [
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 4,
+          "printed_page": "ii",
+          "section": "Summary"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 7,
+          "printed_page": "v",
+          "section": "Table 1"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 26,
+          "printed_page": "16",
+          "section": "Diary"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 27,
+          "printed_page": "17",
+          "section": "Diary"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 34,
+          "printed_page": "24",
+          "section": "Diary Aug 5"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 44,
+          "printed_page": null,
+          "section": "Fig A2"
+        },
+        {
+          "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+          "source_id": "S3",
+          "sheet": "WELL_HEADER",
+          "sheet_number": 6,
+          "sheet_count": 21,
+          "section": "HQPD sheet WELL_HEADER",
+          "what": "Spudded 1975-07-04, Completed 1975-08-05"
+        }
+      ],
+      "other_sources": [
+        {
+          "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+          "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+          "source_id": "S2",
+          "pdf_page": 2,
+          "printed_page": null,
+          "section": "Well summary",
+          "what": "Spud 3-7-75"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+          "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+          "source_id": "S2",
+          "pdf_page": 3,
+          "printed_page": null,
+          "section": "Daily activity",
+          "what": "move rig 22 m"
+        }
+      ],
+      "decision_ref": [
+        "D5",
+        "D6",
+        "D22"
+      ],
+      "decision_source_files": [
+        "30_7-1_30-07-01_PB-706-0373.PDF",
+        "30_7-1_30-07-01_PB-707-1586.PDF",
+        "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+        "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+      ]
+    },
+    "header_cross_check": {
+      "hqpd_well_header": {
+        "well_name": "30/7-1X",
+        "kb_elevation_m": 22.9,
+        "water_depth_m": 109.1,
+        "td_md_rkb_m": 1007,
+        "td_tvd_rkb_m": null,
+        "spudded": "1975-07-04",
+        "completed": "1975-08-05",
+        "status": "JA",
+        "rig": "POLYGLOMAR DRILL",
+        "operator": "NORSK HYDRO A/S",
+        "unexplained_value": "1024 (Status Code column)",
+        "source": {
+          "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+          "source_id": "S3",
+          "sheet": "WELL_HEADER",
+          "sheet_number": 6,
+          "sheet_count": 21,
+          "section": "HQPD sheet WELL_HEADER"
+        },
+        "also": {
+          "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+          "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_2.CSV",
+          "source_id": "S4",
+          "sheet": "WELL_HEADER",
+          "sheet_number": 6,
+          "sheet_count": 21,
+          "section": "HQPD sheet WELL_HEADER"
+        }
+      },
+      "result": "TD and dates agree; KB 22.9 vs 23 m and WD 109.1 vs 110 m differ slightly (report used)",
+      "decision_ref": [
+        "D3",
+        "D4",
+        "D25"
+      ],
+      "decision_source_files": [
+        "30_7-1_30-07-01_PB-706-0373.PDF",
+        "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+        "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+        "30_7-1_6567DEV.TXT"
+      ]
+    }
+  },
+  "mud_weight": {
+    "mud_system": {
+      "value": "Sea water (36\" and 26\" sections); sea water / salt water gel (Milben, Flosal, caustic, Drispac, LCM: Mica, Nut Plug, Kwik Seal, Milplug) in 17 1/2\" section",
+      "contractor": "Milchem",
+      "sources": [
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 36,
+          "printed_page": "26",
+          "section": "6.3 Mud"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 37,
+          "printed_page": "27",
+          "section": "6.3 Mud"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 38,
+          "printed_page": "28",
+          "section": "Table A.6 'SEA W.-SALT GEL'"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 44,
+          "printed_page": null,
+          "section": "Fig A2 mud materials"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+          "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+          "source_id": "S2",
+          "pdf_page": 11,
+          "printed_page": null,
+          "section": "Mud materials cost summary"
+        },
+        {
+          "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+          "source_id": "S3",
+          "sheet": "MUD_WEIGHT",
+          "sheet_number": 4,
+          "sheet_count": 21,
+          "section": "HQPD sheet MUD_WEIGHT",
+          "what": "SEAWATER, SEAWATER/GEL"
+        }
+      ]
+    },
+    "by_section": [
+      {
+        "hole_size_in": "36",
+        "interval_m": "133-197",
+        "mw_sg": null,
+        "mw_as_printed": "sea water",
+        "note": "returns to seafloor; 450 bbl viscous mud",
+        "sources": [
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 36,
+            "printed_page": "26",
+            "section": "6.3 Mud"
+          }
+        ]
+      },
+      {
+        "hole_size_in": "26",
+        "interval_m": "197-346",
+        "mw_sg": 1.06,
+        "mw_as_printed": "sea water; displaced with 1.06 sp.gr. before 20\" casing; bit record 8,6 (ppg)",
+        "sources": [
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 36,
+            "printed_page": "26",
+            "section": "6.3 Mud"
+          },
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 38,
+            "printed_page": "28",
+            "section": "Table A.6"
+          }
+        ]
+      },
+      {
+        "hole_size_in": "17 1/2",
+        "interval_m": "346-1007",
+        "mw_sg_range": [
+          1.07,
+          1.14
+        ],
+        "mw_sg": null,
+        "mw_as_printed": "1,07-1,14 sp.gr. (Table A.7); bit record 9.0 (ppg); mud recap 8.9-9.4 ppg",
+        "sources": [
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 39,
+            "printed_page": "29",
+            "section": "Table A.7"
+          },
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 38,
+            "printed_page": "28",
+            "section": "Table A.6"
+          },
+          {
+            "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+            "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+            "source_id": "S2",
+            "pdf_page": 19,
+            "printed_page": null,
+            "section": "Drilling Mud Recap"
+          }
+        ],
+        "decision_ref": [
+          "D15"
+        ],
+        "decision_source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+        ]
+      }
+    ],
+    "by_depth": [
+      {
+        "depth_md_m": 340,
+        "mw_sg": 1.06,
+        "mw_as_printed": "1,06 sp.gr.",
+        "rheology": {
+          "funnel_vis": "62",
+          "pv": "15",
+          "yp": "15",
+          "ph": "7,5"
+        },
+        "mud_type": "SEAWATER",
+        "date": null,
+        "sources": [
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 39,
+            "printed_page": "29",
+            "section": "Table A.7 Mud report - well 30/7-1"
+          },
+          {
+            "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+            "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+            "source_id": "S3",
+            "sheet": "MUD_WEIGHT",
+            "sheet_number": 4,
+            "sheet_count": 21,
+            "section": "HQPD sheet MUD_WEIGHT",
+            "what": "340 m 1.06 g/cc"
+          }
+        ],
+        "other_sources": [
+          {
+            "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+            "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+            "source_id": "S2",
+            "pdf_page": 18,
+            "printed_page": null,
+            "section": "Drilling Mud Recap (handwritten)",
+            "what": "8.7 / 8.8 ppg (13-15/7)"
+          }
+        ],
+        "decision_ref": [
+          "D15"
+        ],
+        "decision_source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+        ]
+      },
+      {
+        "depth_md_m": 434,
+        "mw_sg": 1.09,
+        "mw_as_printed": "1,09 sp.gr.",
+        "rheology": {
+          "funnel_vis": "42",
+          "pv": null,
+          "yp": null,
+          "ph": "7,5"
+        },
+        "mud_type": "SEAWATER/GEL",
+        "date": null,
+        "sources": [
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 39,
+            "printed_page": "29",
+            "section": "Table A.7 Mud report - well 30/7-1"
+          },
+          {
+            "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+            "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+            "source_id": "S3",
+            "sheet": "MUD_WEIGHT",
+            "sheet_number": 4,
+            "sheet_count": 21,
+            "section": "HQPD sheet MUD_WEIGHT",
+            "what": "434 m 1.09 g/cc"
+          }
+        ],
+        "other_sources": [
+          {
+            "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+            "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+            "source_id": "S2",
+            "pdf_page": 18,
+            "printed_page": null,
+            "section": "Drilling Mud Recap (handwritten)",
+            "what": "9.1 ppg (16/7)"
+          }
+        ],
+        "decision_ref": [
+          "D15"
+        ],
+        "decision_source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+        ]
+      },
+      {
+        "depth_md_m": 679,
+        "mw_sg": 1.08,
+        "mw_as_printed": "1,08 sp.gr.",
+        "rheology": {
+          "funnel_vis": "43",
+          "pv": null,
+          "yp": null,
+          "ph": "9,0"
+        },
+        "mud_type": "SEAWATER/GEL",
+        "date": null,
+        "sources": [
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 39,
+            "printed_page": "29",
+            "section": "Table A.7 Mud report - well 30/7-1"
+          },
+          {
+            "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+            "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+            "source_id": "S3",
+            "sheet": "MUD_WEIGHT",
+            "sheet_number": 4,
+            "sheet_count": 21,
+            "section": "HQPD sheet MUD_WEIGHT",
+            "what": "679 m 1.08 g/cc"
+          }
+        ],
+        "other_sources": [
+          {
+            "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+            "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+            "source_id": "S2",
+            "pdf_page": 18,
+            "printed_page": null,
+            "section": "Drilling Mud Recap (handwritten)",
+            "what": "9.1 ppg (17/7)"
+          }
+        ],
+        "decision_ref": [
+          "D15"
+        ],
+        "decision_source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+        ]
+      },
+      {
+        "depth_md_m": 894,
+        "mw_sg": 1.08,
+        "mw_as_printed": "1,08 sp.gr.",
+        "rheology": {
+          "funnel_vis": "50",
+          "pv": null,
+          "yp": null,
+          "ph": "10,0"
+        },
+        "mud_type": "SEAWATER/GEL",
+        "date": null,
+        "sources": [
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 39,
+            "printed_page": "29",
+            "section": "Table A.7 Mud report - well 30/7-1"
+          },
+          {
+            "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+            "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+            "source_id": "S3",
+            "sheet": "MUD_WEIGHT",
+            "sheet_number": 4,
+            "sheet_count": 21,
+            "section": "HQPD sheet MUD_WEIGHT",
+            "what": "894 m 1.08 g/cc"
+          }
+        ],
+        "other_sources": [
+          {
+            "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+            "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+            "source_id": "S2",
+            "pdf_page": 19,
+            "printed_page": null,
+            "section": "Drilling Mud Recap (handwritten)",
+            "what": "9.0 ppg (18/7, partly illegible)"
+          }
+        ],
+        "decision_ref": [
+          "D15"
+        ],
+        "decision_source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+        ]
+      },
+      {
+        "depth_md_m": 943,
+        "mw_sg": 1.07,
+        "mw_as_printed": "1,07 sp.gr.",
+        "rheology": {
+          "funnel_vis": "44",
+          "pv": null,
+          "yp": null,
+          "ph": "10,0"
+        },
+        "mud_type": "SEAWATER/GEL",
+        "date": null,
+        "sources": [
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 39,
+            "printed_page": "29",
+            "section": "Table A.7 Mud report - well 30/7-1"
+          },
+          {
+            "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+            "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+            "source_id": "S3",
+            "sheet": "MUD_WEIGHT",
+            "sheet_number": 4,
+            "sheet_count": 21,
+            "section": "HQPD sheet MUD_WEIGHT",
+            "what": "943 m 1.07 g/cc"
+          }
+        ],
+        "other_sources": [
+          {
+            "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+            "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+            "source_id": "S2",
+            "pdf_page": 19,
+            "printed_page": null,
+            "section": "Drilling Mud Recap (handwritten)",
+            "what": "8.9 ppg (19/7, partly illegible)"
+          }
+        ],
+        "decision_ref": [
+          "D15"
+        ],
+        "decision_source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+        ]
+      },
+      {
+        "depth_md_m": 949,
+        "mw_sg": 1.07,
+        "mw_as_printed": "1,07 sp.gr.",
+        "rheology": {
+          "funnel_vis": "38",
+          "pv": null,
+          "yp": null,
+          "ph": "10,0"
+        },
+        "mud_type": "SEAWATER/GEL",
+        "date": null,
+        "sources": [
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 39,
+            "printed_page": "29",
+            "section": "Table A.7 Mud report - well 30/7-1"
+          },
+          {
+            "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+            "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+            "source_id": "S3",
+            "sheet": "MUD_WEIGHT",
+            "sheet_number": 4,
+            "sheet_count": 21,
+            "section": "HQPD sheet MUD_WEIGHT",
+            "what": "949 m 1.07 g/cc"
+          }
+        ],
+        "other_sources": [
+          {
+            "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+            "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+            "source_id": "S2",
+            "pdf_page": 19,
+            "printed_page": null,
+            "section": "Drilling Mud Recap (handwritten)",
+            "what": "9.4 ppg (21/7)"
+          }
+        ],
+        "decision_ref": [
+          "D15"
+        ],
+        "decision_source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+        ]
+      },
+      {
+        "depth_md_m": 1007,
+        "mw_sg": 1.14,
+        "mw_as_printed": "1,14 sp.gr.",
+        "rheology": {
+          "funnel_vis": "65",
+          "pv": null,
+          "yp": null,
+          "ph": "9,5"
+        },
+        "mud_type": "SEAWATER/GEL",
+        "date": null,
+        "sources": [
+          {
+            "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+            "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+            "source_id": "S1",
+            "pdf_page": 39,
+            "printed_page": "29",
+            "section": "Table A.7 Mud report - well 30/7-1"
+          },
+          {
+            "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+            "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+            "source_id": "S3",
+            "sheet": "MUD_WEIGHT",
+            "sheet_number": 4,
+            "sheet_count": 21,
+            "section": "HQPD sheet MUD_WEIGHT",
+            "what": "1007 m 1.14 g/cc"
+          }
+        ],
+        "other_sources": [
+          {
+            "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+            "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+            "source_id": "S2",
+            "pdf_page": 19,
+            "printed_page": null,
+            "section": "Drilling Mud Recap (handwritten)",
+            "what": "9.0 ppg at 991 m (22-23/7)"
+          }
+        ],
+        "decision_ref": [
+          "D15"
+        ],
+        "decision_source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+        ]
+      }
+    ],
+    "cross_checks": {
+      "hqpd_mud_weight_sheet": {
+        "result": "7 rows identical to Table A.7 (g/cc); comment 'No dates given.'",
+        "sources": [
+          {
+            "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+            "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+            "source_id": "S3",
+            "sheet": "MUD_WEIGHT",
+            "sheet_number": 4,
+            "sheet_count": 21,
+            "section": "HQPD sheet MUD_WEIGHT"
+          },
+          {
+            "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+            "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_2.CSV",
+            "source_id": "S4",
+            "sheet": "MUD_WEIGHT",
+            "sheet_number": 4,
+            "sheet_count": 21,
+            "section": "HQPD sheet MUD_WEIGHT"
+          }
+        ]
+      },
+      "mud_contractor_recap_ppg": {
+        "values": {
+          "340": "8.7 / 8.8 ppg (13-15/7)",
+          "434": "9.1 ppg (16/7)",
+          "679": "9.1 ppg (17/7)",
+          "894": "9.0 ppg (18/7, partly illegible)",
+          "943": "8.9 ppg (19/7, partly illegible)",
+          "949": "9.4 ppg (21/7)",
+          "1007": "9.0 ppg at 991 m (22-23/7)"
+        },
+        "note": "Handwritten, partly illegible; slightly different from sp.gr. table (different sampling times). Fishing period 26-29/7: 8.3-8.6 ppg; 18.5 ppg gel slurry 300 bbl on standby; 12 ppg reserve mud built 17/7.",
+        "sources": [
+          {
+            "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+            "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+            "source_id": "S2",
+            "pdf_page": 18,
+            "printed_page": null,
+            "section": "Drilling Mud Recap p2"
+          },
+          {
+            "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+            "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+            "source_id": "S2",
+            "pdf_page": 19,
+            "printed_page": null,
+            "section": "Drilling Mud Recap p3"
+          },
+          {
+            "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+            "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+            "source_id": "S2",
+            "pdf_page": 6,
+            "printed_page": null,
+            "section": "Daily activity 17/7"
+          },
+          {
+            "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+            "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+            "source_id": "S2",
+            "pdf_page": 9,
+            "printed_page": null,
+            "section": "Daily activity 29/7"
+          }
+        ],
+        "decision_ref": [
+          "D15",
+          "D24",
+          "D23"
+        ],
+        "decision_source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+          "30_7-1_30-07-01_PB-707-1586.JSON"
+        ]
+      },
+      "fig_a2_mud_wt_column": {
+        "values_as_read": "approx. 1.0, 1.08, 1.02, 1.06, 1.04/1.06, 1.09, 1.10, 1.08 (top to bottom)",
+        "source": {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 44,
+          "printed_page": null,
+          "section": "Fig A2 Drilling progress, MUD WT SP.GR column"
+        },
+        "decision_ref": [
+          "D27"
+        ],
+        "decision_source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF"
+        ]
+      }
+    },
+    "pre_drill_plan_from_plot": {
+      "used_as_measured": false,
+      "type": "pre-drill anticipated mud weight (estimate)",
+      "unit": "g/cc (equivalent mud weight)",
+      "depth_reference": "m RKB (TVD MSL column = 0 placeholder)",
+      "note": "Digitised from the '30/7-1 ESTIMATE' plot S5 [30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF]; each depth duplicated in sheet (100 rows -> 50 kept); extends to 5000 m although TD was 1007 m. Pore pressure, frac and overburden columns empty.",
+      "points": [
+        {
+          "depth_m": 200,
+          "mw_gradient_g_cc": 1.186
+        },
+        {
+          "depth_m": 300,
+          "mw_gradient_g_cc": 1.125
+        },
+        {
+          "depth_m": 400,
+          "mw_gradient_g_cc": 1.107
+        },
+        {
+          "depth_m": 500,
+          "mw_gradient_g_cc": 1.108
+        },
+        {
+          "depth_m": 600,
+          "mw_gradient_g_cc": 1.105
+        },
+        {
+          "depth_m": 700,
+          "mw_gradient_g_cc": 1.117
+        },
+        {
+          "depth_m": 800,
+          "mw_gradient_g_cc": 1.111
+        },
+        {
+          "depth_m": 900,
+          "mw_gradient_g_cc": 1.106
+        },
+        {
+          "depth_m": 1000,
+          "mw_gradient_g_cc": 1.107
+        },
+        {
+          "depth_m": 1100,
+          "mw_gradient_g_cc": 1.104
+        },
+        {
+          "depth_m": 1200,
+          "mw_gradient_g_cc": 1.105
+        },
+        {
+          "depth_m": 1300,
+          "mw_gradient_g_cc": 1.103
+        },
+        {
+          "depth_m": 1400,
+          "mw_gradient_g_cc": 1.104
+        },
+        {
+          "depth_m": 1500,
+          "mw_gradient_g_cc": 1.104
+        },
+        {
+          "depth_m": 1600,
+          "mw_gradient_g_cc": 1.106
+        },
+        {
+          "depth_m": 1700,
+          "mw_gradient_g_cc": 1.107
+        },
+        {
+          "depth_m": 1800,
+          "mw_gradient_g_cc": 1.107
+        },
+        {
+          "depth_m": 1900,
+          "mw_gradient_g_cc": 1.11
+        },
+        {
+          "depth_m": 2000,
+          "mw_gradient_g_cc": 1.12
+        },
+        {
+          "depth_m": 2100,
+          "mw_gradient_g_cc": 1.129
+        },
+        {
+          "depth_m": 2200,
+          "mw_gradient_g_cc": 1.138
+        },
+        {
+          "depth_m": 2300,
+          "mw_gradient_g_cc": 1.148
+        },
+        {
+          "depth_m": 2400,
+          "mw_gradient_g_cc": 1.163
+        },
+        {
+          "depth_m": 2500,
+          "mw_gradient_g_cc": 1.194
+        },
+        {
+          "depth_m": 2600,
+          "mw_gradient_g_cc": 1.343
+        },
+        {
+          "depth_m": 2700,
+          "mw_gradient_g_cc": 1.432
+        },
+        {
+          "depth_m": 2800,
+          "mw_gradient_g_cc": 1.503
+        },
+        {
+          "depth_m": 2900,
+          "mw_gradient_g_cc": 1.556
+        },
+        {
+          "depth_m": 3000,
+          "mw_gradient_g_cc": 1.586
+        },
+        {
+          "depth_m": 3100,
+          "mw_gradient_g_cc": 1.612
+        },
+        {
+          "depth_m": 3200,
+          "mw_gradient_g_cc": 1.633
+        },
+        {
+          "depth_m": 3300,
+          "mw_gradient_g_cc": 1.646
+        },
+        {
+          "depth_m": 3400,
+          "mw_gradient_g_cc": 1.666
+        },
+        {
+          "depth_m": 3500,
+          "mw_gradient_g_cc": 1.681
+        },
+        {
+          "depth_m": 3600,
+          "mw_gradient_g_cc": 1.701
+        },
+        {
+          "depth_m": 3700,
+          "mw_gradient_g_cc": 1.719
+        },
+        {
+          "depth_m": 3800,
+          "mw_gradient_g_cc": 1.865
+        },
+        {
+          "depth_m": 3900,
+          "mw_gradient_g_cc": 1.985
+        },
+        {
+          "depth_m": 4000,
+          "mw_gradient_g_cc": 2.031
+        },
+        {
+          "depth_m": 4100,
+          "mw_gradient_g_cc": 2.054
+        },
+        {
+          "depth_m": 4200,
+          "mw_gradient_g_cc": 2.07
+        },
+        {
+          "depth_m": 4300,
+          "mw_gradient_g_cc": 2.08
+        },
+        {
+          "depth_m": 4400,
+          "mw_gradient_g_cc": 2.085
+        },
+        {
+          "depth_m": 4500,
+          "mw_gradient_g_cc": 2.09
+        },
+        {
+          "depth_m": 4600,
+          "mw_gradient_g_cc": 2.09
+        },
+        {
+          "depth_m": 4700,
+          "mw_gradient_g_cc": 2.091
+        },
+        {
+          "depth_m": 4800,
+          "mw_gradient_g_cc": 2.095
+        },
+        {
+          "depth_m": 4900,
+          "mw_gradient_g_cc": 2.098
+        },
+        {
+          "depth_m": 5000,
+          "mw_gradient_g_cc": 2.1
+        }
+      ],
+      "plot_labels": {
+        "values": "1.09 at ~750 m; 1.215 jumping to 1.33 at ~2600 m; 1.74 jumping to 1.86 at ~3800 m; ~2.1 at 5000 m",
+        "source": {
+          "file": "30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF",
+          "file_also": null,
+          "source_id": "S5",
+          "section": "plot labels"
+        }
+      },
+      "sources": [
+        {
+          "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+          "source_id": "S3",
+          "sheet": "PP_FG_OG",
+          "sheet_number": 5,
+          "sheet_count": 21,
+          "section": "HQPD sheet PP_FG_OG",
+          "what": "Type U, Method dep, data source Operator's FWRept./Disc.Rept./Comp.Rept., updated 1996-12-08"
+        },
+        {
+          "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+          "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_2.CSV",
+          "source_id": "S4",
+          "sheet": "PP_FG_OG",
+          "sheet_number": 5,
+          "sheet_count": 21,
+          "section": "HQPD sheet PP_FG_OG"
+        },
+        {
+          "file": "30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF",
+          "file_also": null,
+          "source_id": "S5",
+          "section": "Fig. 1 Depth vs anticipated mud weights and frac pressures"
+        }
+      ],
+      "decision_ref": [
+        "D16"
+      ],
+      "decision_source_files": [
+        "30_7-1_30-07-01_PB-706-0373.PDF",
+        "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+        "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+        "30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF"
+      ]
+    }
+  },
+  "pore_pressure": {
+    "measured_points": [],
+    "note": "No measured pore pressure: no RFT/FMT/MDT, no DST, no logs (well junked & abandoned at 1007 m in Recent-Miocene/Oligocene shallow section). Indirect indicators only: hole drilled with 1.06-1.14 sp.gr. mud without kicks or gas reported; losses at 358 m and ~943 m and formation taking fluid at 200 psi during fishing suggest normal/weak shallow formations. Only plot available is the pre-drill ESTIMATE of anticipated mud weights/frac pressures S5 [30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF].",
+    "plot_png": "images/30_7-1/30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.png",
+    "plot_is": "pre-drill estimate (not measured)",
+    "sources": [
+      {
+        "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+        "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+        "source_id": "S1",
+        "pdf_page": 19,
+        "printed_page": "9",
+        "section": "No logging performed"
+      },
+      {
+        "file": "30_7-1_6567.REP",
+        "file_also": null,
+        "source_id": "S8",
+        "section": "processing report"
+      },
+      {
+        "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+        "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+        "source_id": "S3",
+        "sheet": "PP_FG_OG",
+        "sheet_number": 5,
+        "sheet_count": 21,
+        "section": "HQPD sheet PP_FG_OG"
+      },
+      {
+        "file": "30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF",
+        "file_also": null,
+        "source_id": "S5",
+        "section": "estimate plot"
+      }
+    ],
+    "decision_ref": [
+      "D19",
+      "D17",
+      "D16"
+    ],
+    "decision_source_files": [
+      "30_7-1_30-07-01_PB-706-0373.PDF",
+      "30_7-1_30-07-01_PB-707-1586.PDF",
+      "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+      "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+      "30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF",
+      "30_7-1_6567.QC",
+      "30_7-1_6567.REP"
+    ]
+  },
+  "strength_tests": {
+    "tests": [],
+    "note": "No LOT/FIT/XLOT/minifrac: the only shoes (30\" 188 m, 20\" 340 m) have no recorded formation test, and the 13 3/8\" casing was never run. Only BOP/line pressure tests (choke/kill 2000/5000 psi) recorded. HQPD workbooks contain only REF_LOT_FIT_MINIFRAC lookup sheet S3 [30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX].",
+    "sources": [
+      {
+        "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+        "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+        "source_id": "S1",
+        "pdf_page": 17,
+        "printed_page": "7",
+        "section": "4.1 Summary"
+      },
+      {
+        "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+        "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+        "source_id": "S1",
+        "pdf_page": 28,
+        "printed_page": "18",
+        "section": "Diary July 14"
+      },
+      {
+        "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+        "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+        "source_id": "S3",
+        "sheet": "REF_LOT_FIT_MINIFRAC",
+        "sheet_number": 10,
+        "sheet_count": 21,
+        "section": "HQPD sheet REF_LOT_FIT_MINIFRAC",
+        "what": "lookup only"
+      }
+    ],
+    "decision_ref": [
+      "D19"
+    ],
+    "decision_source_files": [
+      "30_7-1_30-07-01_PB-706-0373.PDF",
+      "30_7-1_30-07-01_PB-707-1586.PDF",
+      "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+      "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+      "30_7-1_6567.QC",
+      "30_7-1_6567.REP"
+    ],
+    "planned_frac_gradient": {
+      "used_as_measured": false,
+      "confidence": "low",
+      "unit": "equivalent mud weight sp.gr.",
+      "points": [
+        {
+          "depth_m_approx": 750,
+          "frac_sg": 1.75,
+          "label_as_printed": "1,75 (poorly legible)"
+        },
+        {
+          "depth_m_approx": 2600,
+          "frac_sg": 1.79,
+          "label_as_printed": "1.79"
+        },
+        {
+          "depth_m_approx": 3800,
+          "frac_sg": 2.28,
+          "label_as_printed": "2.28"
+        }
+      ],
+      "source": {
+        "file": "30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF",
+        "file_also": null,
+        "source_id": "S5",
+        "section": "Fig. 1 anticipated frac pressures (circles)"
+      },
+      "decision_ref": [
+        "D18"
+      ],
+      "decision_source_files": [
+        "30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF",
+        "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+        "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+      ]
+    }
+  },
+  "incidents": [
+    {
+      "type": "drilling_hazard",
+      "subtype": "boulders / spud problems",
+      "depth_md_m": "160-170",
+      "date": "1975-07-03/04",
+      "mw_sg": null,
+      "description": "Boulders at 160-170 m while drilling 26\" pilot at first spud; template tilted, rig skidded 50 ft and re-spudded July 5.",
+      "lost_time": null,
+      "sources": [
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 26,
+          "printed_page": "16",
+          "section": "Diary July 3-4"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 17,
+          "printed_page": "7",
+          "section": "4.1 Summary"
+        }
+      ],
+      "other_sources": [
+        {
+          "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+          "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+          "source_id": "S2",
+          "pdf_page": 3,
+          "printed_page": null,
+          "section": "Daily activity"
+        }
+      ],
+      "note": "Glacial boulder clay (217-283 m in Section B) - mechanical, not pressure related.",
+      "decision_ref": [
+        "D22"
+      ],
+      "decision_source_files": [
+        "30_7-1_30-07-01_PB-706-0373.PDF",
+        "30_7-1_30-07-01_PB-707-1586.PDF"
+      ]
+    },
+    {
+      "type": "loss_of_circulation",
+      "subtype": "lost returns (with riser leak)",
+      "depth_md_m": 943,
+      "date": "1975-07-19",
+      "mw_sg": 1.07,
+      "mw_as_printed": "1,07 sp.gr. (Table A.7 at 943 m); 8.9 ppg (mud recap, illegible)",
+      "volume": "500 bbl",
+      "description": "POOH to shoe after drilling to 943 m (S1 [30_7-1_30-07-01_PB-706-0373.PDF] diary: 949 m on July 18), lost returns, leak found in riser; RIH to 937 m, pumped mud with LCM, regained circulation; 'Lost 500 bbl'.",
+      "lost_time": "Loss of circulation total 0.604 days (Table A.3, all loss events)",
+      "sources": [
+        {
+          "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+          "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+          "source_id": "S2",
+          "pdf_page": 7,
+          "printed_page": null,
+          "section": "Daily activity 19/7"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 29,
+          "printed_page": "19",
+          "section": "Diary July 19"
+        }
+      ],
+      "other_sources": [
+        {
+          "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+          "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+          "source_id": "S2",
+          "pdf_page": 19,
+          "printed_page": null,
+          "section": "Mud recap 20-7"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 20,
+          "printed_page": "10",
+          "section": "Table A.3"
+        }
+      ],
+      "note": "Possible weak/porous sands (S2 [30_7-1_30-07-01_PB-707-1586.PDF] notes 'extremely porous formation' at 894 m); partly riser leak. Losses at 1.07 sp.gr. indicate low fracture/loss threshold in 17 1/2\" sand section.",
+      "decision_ref": [
+        "D12"
+      ],
+      "decision_source_files": [
+        "30_7-1_30-07-01_PB-706-0373.PDF",
+        "30_7-1_30-07-01_PB-707-1586.PDF"
+      ]
+    },
+    {
+      "type": "loss_of_circulation",
+      "depth_md_m": 358,
+      "date": "1975-07-21",
+      "mw_sg": null,
+      "mw_as_printed": "9.0 ppg mud with 12 ppb LCM pumped",
+      "volume": "550 bbl",
+      "description": "Bridge at 345 m, drilled 345-358 m; 'Loose circulation at 358 m. Pump 550 bbl. 9.0 ppg mud with 12 ppb LCM into annulus. Mud standing 30 m below rotary table.' Mixed 15 ppb LCM; circulation regained July 22.",
+      "lost_time": "Loss of circulation total 0.604 days (Table A.3)",
+      "sources": [
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 30,
+          "printed_page": "20",
+          "section": "Diary July 21-22, 1975"
+        }
+      ],
+      "other_sources": [
+        {
+          "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+          "source_id": "S3",
+          "sheet": "LOST_CIRCULATION",
+          "sheet_number": 3,
+          "sheet_count": 21,
+          "section": "HQPD sheet LOST_CIRCULATION",
+          "what": "368 m MD RKB, 550 bbls"
+        },
+        {
+          "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+          "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_2.CSV",
+          "source_id": "S4",
+          "sheet": "LOST_CIRCULATION",
+          "sheet_number": 3,
+          "sheet_count": 21,
+          "section": "HQPD sheet LOST_CIRCULATION"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 20,
+          "printed_page": "10",
+          "section": "Table A.3"
+        }
+      ],
+      "note": "Losses just below 20\" shoe (340 m) in loose sand/soft clay at ~9.0 ppg (~1.08 sg) - shallow formations weak; useful as lower bound on loss gradient for planning.",
+      "decision_ref": [
+        "D10",
+        "D11"
+      ],
+      "decision_source_files": [
+        "30_7-1_30-07-01_PB-706-0373.PDF",
+        "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+        "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+      ]
+    },
+    {
+      "type": "wellbore_instability",
+      "subtype": "bridges / tight hole",
+      "depth_md_m": "345-944",
+      "date": "1975-07-21/23",
+      "mw_sg": 1.07,
+      "mw_as_printed": "1,07 sp.gr.; 9.4 ppg (mud recap 21-7)",
+      "description": "Bridges through 17 1/2\" hole; washed and reamed 350-906 m and 906-944 m before drilling ahead to 1007 m.",
+      "lost_time": null,
+      "sources": [
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 30,
+          "printed_page": "20",
+          "section": "Diary July 21-23"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+          "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+          "source_id": "S2",
+          "pdf_page": 7,
+          "printed_page": null,
+          "section": "Daily activity 21/7-22/7"
+        }
+      ],
+      "other_sources": [
+        {
+          "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+          "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+          "source_id": "S2",
+          "pdf_page": 19,
+          "printed_page": null,
+          "section": "Mud recap remarks 'bridges'"
+        }
+      ],
+      "note": "Unconsolidated sands/soft clays; mechanical instability rather than overpressure."
+    },
+    {
+      "type": "stuck_pipe",
+      "depth_md_m": 420,
+      "date": "1975-07-23",
+      "mw_sg": 1.14,
+      "mw_as_printed": "1,14 sp.gr. at 1007 m (Table A.7); 9.0 ppg (mud recap 22-23/7)",
+      "description": "After drilling to 1007 m, POOH to run 13 3/8\" casing; BHA stuck with bit at 420 m RKB beneath 20\" shoe. Pulled 320,000/350,000 lbs, backed off, jarred, washed over to 393 m (washpipe twisted off), oil jars parted; decision to P&A Aug 1; well junked.",
+      "lost_time": "Fishing 6.896 days (18.1 %)",
+      "sources": [
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 17,
+          "printed_page": "7",
+          "section": "4.1 Summary"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 22,
+          "printed_page": "12",
+          "section": "4.3 Fishing"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 23,
+          "printed_page": "13",
+          "section": "4.3 Fishing"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 20,
+          "printed_page": "10",
+          "section": "Table A.3"
+        }
+      ],
+      "other_sources": [
+        {
+          "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+          "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+          "source_id": "S2",
+          "pdf_page": 7,
+          "printed_page": null,
+          "section": "Daily activity 22/7"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 44,
+          "printed_page": null,
+          "section": "Fig A2"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 46,
+          "printed_page": null,
+          "section": "Fig A4 fish 333,00-418,34 m"
+        },
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 18,
+          "printed_page": "8",
+          "section": "Time distribution text"
+        }
+      ],
+      "note": "Mechanical sticking in loose lignitic sand (399-461 m); no indication of overpressure.",
+      "decision_ref": [
+        "D13",
+        "D14"
+      ],
+      "decision_source_files": [
+        "30_7-1_30-07-01_PB-706-0373.PDF",
+        "30_7-1_30-07-01_PB-707-1586.PDF",
+        "30_7-1_30-07-01_PB-706-0373.JSON"
+      ]
+    },
+    {
+      "type": "loss_of_circulation",
+      "subtype": "formation took fluid during fishing",
+      "depth_md_m": null,
+      "depth_note": "open hole below 20\" shoe (340 m) / around fish 331-420 m",
+      "date": "1975-07-24/31",
+      "mw_sg": null,
+      "mw_as_printed": "8.3-8.6 ppg (mud recap 26-29/7)",
+      "description": "'Rigged up to circulate while working the fish. The formation started to take fluid at 200 psi pressure without any mud return.'",
+      "lost_time": null,
+      "sources": [
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 22,
+          "printed_page": "12",
+          "section": "4.3 Fishing"
+        }
+      ],
+      "other_sources": [
+        {
+          "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+          "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+          "source_id": "S2",
+          "pdf_page": 19,
+          "printed_page": null,
+          "section": "Mud recap fishing period"
+        }
+      ],
+      "note": "200 psi surface pressure with no returns indicates low injection/fracture pressure in shallow section just below 20\" shoe - qualitative indicator only (no test)."
+    },
+    {
+      "type": "formation_observation",
+      "subtype": "porous formation / fast drilling",
+      "depth_md_m": 894,
+      "date": "1975-07-18",
+      "mw_sg": 1.08,
+      "mw_as_printed": "1,08 sp.gr.",
+      "description": "'Extremely porous formation - rapid penetration rate - continue to weight mud in reserve' (12 ppg reserve mud built 17/7).",
+      "lost_time": null,
+      "sources": [
+        {
+          "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+          "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+          "source_id": "S2",
+          "pdf_page": 6,
+          "printed_page": null,
+          "section": "Daily activity 17/7-18/7"
+        }
+      ],
+      "other_sources": [
+        {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 39,
+          "printed_page": "29",
+          "section": "Table A.7"
+        }
+      ],
+      "note": "Porous sands 580-973 m; reserve heavy mud prepared as precaution - no kick reported."
+    }
+  ],
+  "geology": {
+    "formation_tops": [],
+    "formation_tops_note": "No formation tops given: 'No stratigraphic studies have been carried out'; no logs run.",
+    "objective": "To investigate structural closure at Eocene and Paleocene with possible sand development (not reached).",
+    "age_statements": [
+      {
+        "text": "The formations penetrated are probably Recent to Miocene in age.",
+        "source": {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 49,
+          "printed_page": null,
+          "section": "Section B Geology"
+        }
+      },
+      {
+        "text": "Fig A2 stratigraphy column: Pleistocene to Miocene (upper), Oligocene (lower ~740 m to TD, read approximately)",
+        "source": {
+          "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+          "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+          "source_id": "S1",
+          "pdf_page": 44,
+          "printed_page": null,
+          "section": "Fig A2"
+        }
+      }
+    ],
+    "lithology": [
+      {
+        "from_m": 133,
+        "to_m": 188,
+        "description": "No returns"
+      },
+      {
+        "from_m": 188,
+        "to_m": 217,
+        "description": "Alternating sand and soft clay with shell beds"
+      },
+      {
+        "from_m": 217,
+        "to_m": 283,
+        "description": "Boulder clay: soft clay with igneous and metamorphic boulders of glacial origin"
+      },
+      {
+        "from_m": 283,
+        "to_m": 399,
+        "description": "Alternating loose sand and very soft grey clay, shell beds"
+      },
+      {
+        "from_m": 399,
+        "to_m": 461,
+        "description": "Loose sand with abundant lignite"
+      },
+      {
+        "from_m": 461,
+        "to_m": 529,
+        "description": "Dark greenish/brownish grey soft slightly calcareous clay"
+      },
+      {
+        "from_m": 529,
+        "to_m": 580,
+        "description": "No returns"
+      },
+      {
+        "from_m": 580,
+        "to_m": 973,
+        "description": "Sands with thin clay beds; lignite and glauconite to 825 m; shell fossils"
+      },
+      {
+        "from_m": 973,
+        "to_m": 1007,
+        "description": "Clay grading into claystone, grey soft slightly calcareous, thin poorly sorted sandstones with calcareous cement, some glauconite"
+      }
+    ],
+    "lithology_basis": "Cuttings descriptions only (no logs)",
+    "sources": [
+      {
+        "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+        "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+        "source_id": "S1",
+        "pdf_page": 49,
+        "printed_page": null,
+        "section": "Section B Geology - Lithology"
+      },
+      {
+        "file": "30_7-1_6567.REP",
+        "file_also": null,
+        "source_id": "S8",
+        "section": "processing report"
+      }
+    ],
+    "decision_ref": [
+      "D28"
+    ],
+    "decision_source_files": [
+      "30_7-1_30-07-01_PB-706-0373.PDF",
+      "30_7-1_6567.REP"
+    ]
+  },
+  "images": {
+    "folder": "images/30_7-1",
+    "format": "PNG",
+    "count": 1,
+    "note": "Only pressure-type plot available is the pre-drill estimate TIF S5 [30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF]; no pore-pressure figures in the PDFs.",
+    "list": [
+      {
+        "png": "30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.png",
+        "path": "images/30_7-1/30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.png",
+        "category": "pore_pressure_mw_frac_plot",
+        "title": "30/7-1 ESTIMATE - Fig. 1 DEPTH V.S. ANTICIPATED MUD WEIGHTS AND FRAC PRESSURES (IN EQU. MUD WT.-SP.GR)",
+        "description": "Pre-drill estimate: anticipated mud weight curve (1.09 at ~750 m rising to ~2.1 at 5000 m, steps at ~2600 m and ~3800 m) and frac pressure points (~1.75, 1.79, 2.28 sp.gr.), depth 0-5000 m RKB, x-axis 1.0-2.2 sp.gr.; Robertson HQPD 1998 print 6567A. Not measured data.",
+        "measured_or_estimate": "pre-drill estimate",
+        "source": {
+          "file": "30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF",
+          "source_id": "S5",
+          "folder": "TEST_FLUID_AND_PRESSURE",
+          "page": 1
+        },
+        "crop": "full image",
+        "size_px": "1655x2771",
+        "digitised_data": {
+          "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "sheet": "PP_FG_OG",
+          "sheet_number": 5,
+          "sheet_count": 21,
+          "also": "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+        },
+        "decision_ref": [
+          "D17",
+          "D16",
+          "D18"
+        ],
+        "decision_source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF"
+        ]
+      }
+    ]
+  },
+  "data_quality": {
+    "decisions_log": [
+      {
+        "id": "D1",
+        "type": "data_quality",
+        "field": "meta.file_inventory",
+        "sources_say": [
+          {
+            "value": "2 byte-identical copies (md5 97aa93cef6402eef9cc3b0d15ef4763b)",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] in WELL folder of delivery 2026-11-19_aruss@equinor.com_444592424 and in data\\Archive\\30_7-1\\WELL",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "2 byte-identical copies of OCR JSON (md5 e99a674c92a0ac3bff1f5637dba91e88)",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] companion JSON, same two folders",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.JSON"
+            ]
+          }
+        ],
+        "used": "Counted as one source S1 [30_7-1_30-07-01_PB-706-0373.PDF] with copies = 2",
+        "reason": "Byte-identical files (same md5) are one source per INSTRUCTIONS section 2.",
+        "confidence": "high",
+        "review": "no",
+        "source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-706-0373.JSON"
+        ]
+      },
+      {
+        "id": "D2",
+        "type": "data_quality",
+        "field": "meta.file_inventory / HQPD workbooks",
+        "sources_say": [
+          {
+            "value": "HQPD_1: 'contain converted units according to specification'",
+            "where": "S3 [30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX] [XLSX sheet 1 'INFORMATION']",
+            "files": [
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX"
+            ],
+            "xlsx_sheets": [
+              {
+                "sheet": "INFORMATION",
+                "sheet_number": 1
+              }
+            ]
+          },
+          {
+            "value": "HQPD_2: 'contain original units recoded by the operator'; all data rows identical to HQPD_1 (only float formatting 2.0261111100000004 vs 2.02611111 and REF_UNITS 39 vs 38 rows differ)",
+            "where": "S4 [30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX] [XLSX sheets 1-21]",
+            "files": [
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+            ],
+            "xlsx_sheets": [
+              {
+                "sheet": "INFORMATION",
+                "sheet_number": 1
+              }
+            ]
+          },
+          {
+            "value": "CSV companions contain the same rows as the XLSX",
+            "where": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV / 30_7-1_FM_PRESS_COMPUTED_HQPD_2.CSV",
+            "files": [
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_2.CSV"
+            ]
+          }
+        ],
+        "used": "S3 [30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX] used as primary database source; S4 [30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX] and CSVs recorded as identical cross-checks",
+        "reason": "Data values identical in all four files; no unit differences in this well (all g/cc, m, bbls).",
+        "confidence": "high",
+        "review": "no",
+        "source_files": [
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.CSV"
+        ]
+      },
+      {
+        "id": "D3",
+        "type": "conflict",
+        "field": "well_design.rkb_to_msl_m",
+        "sources_say": [
+          {
+            "value": "23 m (RKB elevation to MSL)",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 7 printed v, Table 1; also Fig A2 pdf_page 44 'RKB to MSL: 23m'",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "22.9 m (KBE, Depth reference KB)",
+            "where": "S3 [30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX] / S4 [30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX] [XLSX sheet 6 'WELL_HEADER']",
+            "files": [
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+            ],
+            "xlsx_sheets": [
+              {
+                "sheet": "WELL_HEADER",
+                "sheet_number": 6
+              }
+            ]
+          }
+        ],
+        "used": "23 (m, report); 22.9 kept as database value in header_cross_check",
+        "reason": "Final well report is the operator's primary record; 0.1 m difference is rounding/resurvey in the database.",
+        "confidence": "high",
+        "review": "no",
+        "source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+        ]
+      },
+      {
+        "id": "D4",
+        "type": "conflict",
+        "field": "well_design.water_depth_m",
+        "sources_say": [
+          {
+            "value": "110 m",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 7 Table 1, pdf_page 11 section 1, pdf_page 43 Fig A1, pdf_page 44 Fig A2",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "109.1 m",
+            "where": "S3 [30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX] / S4 [30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX] [XLSX sheet 6 'WELL_HEADER']",
+            "files": [
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+            ],
+            "xlsx_sheets": [
+              {
+                "sheet": "WELL_HEADER",
+                "sheet_number": 6
+              }
+            ]
+          },
+          {
+            "value": "Seabed 133 m RKB (diary July 3) / 132 m RKB (Fig A5)",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 26 and pdf_page 47",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          }
+        ],
+        "used": "110 m (report); 109.1 recorded in header_cross_check",
+        "reason": "Report value is consistently 110 m; 133 m RKB - 23 m = 110 m. 132 m in Fig A5 is a 1 m drafting difference.",
+        "confidence": "high",
+        "review": "no",
+        "source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+        ]
+      },
+      {
+        "id": "D5",
+        "type": "conflict",
+        "field": "well_design.dates.spud",
+        "sources_say": [
+          {
+            "value": "July 4, 1975",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 4 Summary; pdf_page 44 Fig A2 'Spud in: July 4th-75'",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "1975-07-04",
+            "where": "S3 [30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX] / S4 [30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX] [XLSX sheet 6 'WELL_HEADER'] Spudded",
+            "files": [
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+            ],
+            "xlsx_sheets": [
+              {
+                "sheet": "WELL_HEADER",
+                "sheet_number": 6
+              }
+            ]
+          },
+          {
+            "value": "July 5, 1975 (Table 1); diary: first spud 2400 hrs July 3, template tilted, rig moved 50 ft, re-spud 0500 hrs July 5",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 7 Table 1, pdf_page 26-27 diary",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "Spud date 3/7/75 / 3 July 75",
+            "where": "S2 [30_7-1_30-07-01_PB-707-1586.PDF] pdf_page 2, 18, 19",
+            "files": [
+              "30_7-1_30-07-01_PB-707-1586.PDF"
+            ]
+          }
+        ],
+        "used": "1975-07-04 (official spud, report summary + database); first-attempt (July 3, 2400 hrs) and re-spud (July 5) dates retained in dates block",
+        "reason": "Database and report summary agree on July 4; July 3 2400 hrs is effectively the same start; July 5 is the re-spud after the rig move.",
+        "confidence": "medium",
+        "review": "no",
+        "source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+        ]
+      },
+      {
+        "id": "D6",
+        "type": "conflict",
+        "field": "well_design.dates.abandoned",
+        "sources_say": [
+          {
+            "value": "Aug. 5, 1975 (P&A; diary 'final abandonment' 2100 hrs Aug 5)",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 7 Table 1, pdf_page 34 diary, pdf_page 44 Fig A2",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "1975-08-05 (Completed)",
+            "where": "S3 [30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX] / S4 [30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX] [XLSX sheet 6 'WELL_HEADER']",
+            "files": [
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+            ],
+            "xlsx_sheets": [
+              {
+                "sheet": "WELL_HEADER",
+                "sheet_number": 6
+              }
+            ]
+          },
+          {
+            "value": "Diary entries continue on August 6, 1975 (base plate check, waiting)",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 34",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "Mud recap '3-8-75 P&A @ 1371'; 7/31 decision P&A",
+            "where": "S2 [30_7-1_30-07-01_PB-707-1586.PDF] pdf_page 19 and pdf_page 10",
+            "files": [
+              "30_7-1_30-07-01_PB-707-1586.PDF"
+            ]
+          }
+        ],
+        "used": "1975-08-05",
+        "reason": "Report and database agree; Aug 6 entries are post-abandonment rig activity; mud contractor dates are approximate handwritten entries.",
+        "confidence": "high",
+        "review": "no",
+        "source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+        ]
+      },
+      {
+        "id": "D7",
+        "type": "conflict",
+        "field": "well_design.total_depth.md_m",
+        "sources_say": [
+          {
+            "value": "1007 m",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 4, 7, 17, 39 (Table A.7), 44, 47, 49",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "1007 (TD MD RKB)",
+            "where": "S3 [30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX] / S4 [30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX] [XLSX sheet 6 'WELL_HEADER']",
+            "files": [
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+            ],
+            "xlsx_sheets": [
+              {
+                "sheet": "WELL_HEADER",
+                "sheet_number": 6
+              }
+            ]
+          },
+          {
+            "value": "1006 m (bit 6 depth out)",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 38 Table A.6 bit record",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "991 m ('Drill 17 1/2 hole to 991m')",
+            "where": "S2 [30_7-1_30-07-01_PB-707-1586.PDF] pdf_page 7 and pdf_page 19 mud recap",
+            "files": [
+              "30_7-1_30-07-01_PB-707-1586.PDF"
+            ]
+          },
+          {
+            "value": "'1097 m' (OCR of Fig A2)",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] [JSON OCR] pdf_page 44; rendered page reads '17 1/2\" bit at 1007m'",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.JSON"
+            ]
+          },
+          {
+            "value": "'TOTAL DEPTH 1371 FEET' / 'P&A @ 1371'",
+            "where": "S2 [30_7-1_30-07-01_PB-707-1586.PDF] pdf_page 2 and 19",
+            "files": [
+              "30_7-1_30-07-01_PB-707-1586.PDF"
+            ]
+          }
+        ],
+        "used": "1007 m MD RKB",
+        "reason": "Report (multiple places) and database agree; 1006 is bit-record rounding; 991 m is the mud contractor's last reported depth; 1097 is an OCR error (checked on rendered page); 1371 ft (~418 m) refers to the fish/P&A depth, not TD.",
+        "confidence": "high",
+        "review": "no",
+        "source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+          "30_7-1_30-07-01_PB-706-0373.JSON"
+        ]
+      },
+      {
+        "id": "D8",
+        "type": "conflict",
+        "field": "well_design.casing_and_liners[0].shoe_md_m",
+        "sources_say": [
+          {
+            "value": "188 m",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 7 Table 1, pdf_page 17, pdf_page 27 diary, pdf_page 44 Fig A2",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "188 (Casing Depth MD RKB)",
+            "where": "S3 [30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX] / S4 [30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX] [XLSX sheet 2 'CASING_POINTS']",
+            "files": [
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+            ],
+            "xlsx_sheets": [
+              {
+                "sheet": "CASING_POINTS",
+                "sheet_number": 2
+              }
+            ]
+          },
+          {
+            "value": "180 m (setting depth)",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 36 printed 26, section 6.1 casing table",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          }
+        ],
+        "used": "188 m MD RKB",
+        "reason": "Five independent mentions incl. database give 188 m; 180 in the casing table is treated as a typo.",
+        "confidence": "high",
+        "review": "no",
+        "source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+        ]
+      },
+      {
+        "id": "D9",
+        "type": "conflict",
+        "field": "well_design.hole_sizes",
+        "sources_say": [
+          {
+            "value": "36\" to 197 m, 26\" to 346 m, 17 1/2\" to 1007 m",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 7 Table 1",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "26\" to 345 m RKB",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 17 section 4.1",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "17 1/2\" pilot to 324 m opened to 26\" to 345,5 m",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 28 diary July 11",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "max deviation 3/4 deg at 346 m RKB",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 19; S6 [30_7-1_6567DEV.TXT]",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF",
+              "30_7-1_6567DEV.TXT"
+            ]
+          }
+        ],
+        "used": "Table 1 depths (197 / 346 / 1007 m); 345 and 345,5 m kept as alternate values",
+        "reason": "Differences of <=1 m between summary table and diary; Table 1 is the formal summary.",
+        "confidence": "medium",
+        "review": "no",
+        "source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_6567DEV.TXT"
+        ]
+      },
+      {
+        "id": "D10",
+        "type": "conflict",
+        "field": "incidents[loss_of_circulation 1975-07-21].depth_md_m",
+        "sources_say": [
+          {
+            "value": "358 m ('Loose circulation at 358 m. Pump 550 bbl. 9.0 ppg mud with 12 ppb LCM into annulus')",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 30 printed 20, diary July 21, 1975",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "368 m MD RKB, Volume Lost 550 bbls, mud blank",
+            "where": "S3 [30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX] / S4 [30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX] [XLSX sheet 3 'LOST_CIRCULATION']",
+            "files": [
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+            ],
+            "xlsx_sheets": [
+              {
+                "sheet": "LOST_CIRCULATION",
+                "sheet_number": 3
+              }
+            ]
+          }
+        ],
+        "used": "358 m (report diary); 368 kept in other_sources",
+        "reason": "Database cites the operator's FWR; same volume (550 bbl) shows it is the same event; 368 is most likely a transcription error (no 368 m mention in report).",
+        "confidence": "medium",
+        "review": "yes",
+        "source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+        ]
+      },
+      {
+        "id": "D11",
+        "type": "interpretation",
+        "field": "incidents[loss_of_circulation 1975-07-21].volume",
+        "sources_say": [
+          {
+            "value": "'Pump 550 bbl. 9.0 ppg mud with 12 ppb LCM into annulus. Mud standing 30 m below rotary table'",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 30",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "Volume Lost 550 bbls",
+            "where": "S3 [30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX] / S4 [30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX] [XLSX sheet 3 'LOST_CIRCULATION']",
+            "files": [
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+            ],
+            "xlsx_sheets": [
+              {
+                "sheet": "LOST_CIRCULATION",
+                "sheet_number": 3
+              }
+            ]
+          }
+        ],
+        "used": "550 bbl recorded as volume pumped into annulus (report wording) = database 'volume lost'",
+        "reason": "Report states mud was pumped into annulus with no return (level 30 m below RT); the database interprets it as lost volume.",
+        "confidence": "medium",
+        "review": "no",
+        "source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+        ]
+      },
+      {
+        "id": "D12",
+        "type": "interpretation",
+        "field": "incidents[loss_of_circulation 1975-07-19]",
+        "sources_say": [
+          {
+            "value": "19/7 depth 943: 'PooH to shoe - Lost returns - ... Found leak in riser w/T.V. ... RIH to 937m - Mix Lcm - Pump - Regain circ ... Lost 500 bbl'",
+            "where": "S2 [30_7-1_30-07-01_PB-707-1586.PDF] pdf_page 7 daily activity",
+            "files": [
+              "30_7-1_30-07-01_PB-707-1586.PDF"
+            ]
+          },
+          {
+            "value": "July 19: unable to establish circulation, leak in riser observed, filled hole with seawater, RIH to 937 m, pumped mud with LCM, regained circulation",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 29 diary",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "Mud recap 20-7 remark 'RIH to 937 - mix LCM - Regain circ+cond - POOH - Lost 500 bbl'",
+            "where": "S2 [30_7-1_30-07-01_PB-707-1586.PDF] pdf_page 19",
+            "files": [
+              "30_7-1_30-07-01_PB-707-1586.PDF"
+            ]
+          }
+        ],
+        "used": "Recorded as loss_of_circulation at ~943 m (depth reached), 500 bbl, cause partly riser leak",
+        "reason": "Both sources mention a riser leak, so part/all of the 500 bbl may be lost at the riser rather than to formation; LCM was needed to regain circulation, so a formation loss is possible.",
+        "confidence": "medium",
+        "review": "yes",
+        "source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF"
+        ]
+      },
+      {
+        "id": "D13",
+        "type": "conflict",
+        "field": "incidents[stuck_pipe]",
+        "sources_say": [
+          {
+            "value": "July 23, 1975: drilled 944-1007 m, POOH to set 13 3/8\" casing, pipe stuck with bit at 420 m RKB",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 17 section 4.1 and pdf_page 30 diary",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "22/7: drill to 991 m, POOH to run 13 3/8\" csg, stuck drill pipe at 420 m",
+            "where": "S2 [30_7-1_30-07-01_PB-707-1586.PDF] pdf_page 7 and pdf_page 19",
+            "files": [
+              "30_7-1_30-07-01_PB-707-1586.PDF"
+            ]
+          },
+          {
+            "value": "Fig A2: 'Fishing. Bottom hole assembly stuck beneath 20\" csg shoe, 17 1/2\" bit at 1007m'",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 44",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          }
+        ],
+        "used": "1975-07-23, stuck at 420 m MD RKB after drilling to 1007 m",
+        "reason": "Operator diary is the primary daily record; mud contractor's report runs one day earlier (report dated at midnight).",
+        "confidence": "medium",
+        "review": "no",
+        "source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF"
+        ]
+      },
+      {
+        "id": "D14",
+        "type": "data_quality",
+        "field": "incidents[stuck_pipe].lost_time",
+        "sources_say": [
+          {
+            "value": "'The fishing operation which lasted about 69 days'",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] [JSON OCR] pdf_page 18 printed 8",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF",
+              "30_7-1_30-07-01_PB-706-0373.JSON"
+            ]
+          },
+          {
+            "value": "Fishing 6.896 days, 18.1 %",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 20 printed 10, Table A.3",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "Fishing 18.2 %",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 45 Fig A3",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          }
+        ],
+        "used": "6.896 days",
+        "reason": "Total well time was 37 days 22 hrs, so 69 days is impossible (OCR/typing error for 6.9 days).",
+        "confidence": "high",
+        "review": "no",
+        "source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-706-0373.JSON"
+        ]
+      },
+      {
+        "id": "D15",
+        "type": "interpretation",
+        "field": "mud_weight.by_depth[].mw_sg",
+        "sources_say": [
+          {
+            "value": "sp.gr. 1,06 / 1,09 / 1,08 / 1,08 / 1,07 / 1,07 / 1,14 at 340/434/679/894/943/949/1007 m",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 39 printed 29 Table A.7",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "Same 7 values in g/cc",
+            "where": "S3 [30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX] / S4 [30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX] [XLSX sheet 4 'MUD_WEIGHT']",
+            "files": [
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+            ],
+            "xlsx_sheets": [
+              {
+                "sheet": "MUD_WEIGHT",
+                "sheet_number": 4
+              }
+            ]
+          },
+          {
+            "value": "ppg: 345 m 8.7, 340 m 8.7/8.8, 434 m 9.1, 679 m 9.1, ~894 m 9.0, 943 m 8.9, 949 m 9.4, 991 m 9.0/9.0, fishing 8.3-8.6",
+            "where": "S2 [30_7-1_30-07-01_PB-707-1586.PDF] pdf_page 18-19 Drilling Mud Recap (handwritten)",
+            "files": [
+              "30_7-1_30-07-01_PB-707-1586.PDF"
+            ]
+          },
+          {
+            "value": "Bit record MW 8,6 (bits 3/4) and 9.0 (bit 6, 345-1006 m)",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 38 Table A.6",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          }
+        ],
+        "used": "mw_sg from Table A.7 (identical to database); ppg values kept as printed in other_sources/mw_as_printed, not converted",
+        "reason": "Table A.7 and database agree exactly. Mud recap ppg values are close but not identical (e.g. 949 m 9.4 ppg ~1.13 sg vs 1.07 sg; 1007 m 1.14 sg vs 9.0 ppg at 991 m) - different sample times; handwritten values partly illegible.",
+        "confidence": "medium",
+        "review": "yes",
+        "source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+        ]
+      },
+      {
+        "id": "D16",
+        "type": "interpretation",
+        "field": "mud_weight.pre_drill_plan_from_plot",
+        "sources_say": [
+          {
+            "value": "100 rows = 50 depths (200-5000 m, step 100 m) each duplicated; Type 'U'(Updated), Method 'dep'; only 'Mud Weight Gradient' filled (1.186 ... 2.1); Pore Pressure, Frac Gradient, Overburden blank; TVD MSL = 0 for all rows",
+            "where": "S3 [30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX] / S4 [30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX] [XLSX sheet 5 'PP_FG_OG']",
+            "files": [
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+            ],
+            "xlsx_sheets": [
+              {
+                "sheet": "PP_FG_OG",
+                "sheet_number": 5
+              }
+            ]
+          },
+          {
+            "value": "Plot titled '30/7-1 ESTIMATE' / 'Fig. 1 DEPTH V.S. ANTICIPATED MUD WEIGHTS AND FRAC PRESSURES (IN EQU. MUD WT.-SP.GR)' 0-5000 m",
+            "where": "S5 [30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF]",
+            "files": [
+              "30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF"
+            ]
+          },
+          {
+            "value": "Actual TD 1007 m; actual mud weights 1.06-1.14 sg",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 39 Table A.7",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          }
+        ],
+        "used": "PP_FG_OG treated as digitised pre-drill anticipated mud-weight curve; stored in pre_drill_plan_from_plot with used_as_measured=false; one row per depth kept",
+        "reason": "Values match the TIF estimate curve, extend to 5000 m far below TD (1007 m), and rows are exact duplicates; TVD 0 is a placeholder. Not measured data.",
+        "confidence": "high",
+        "review": "no",
+        "source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF"
+        ]
+      },
+      {
+        "id": "D17",
+        "type": "interpretation",
+        "field": "images.list[0] / pore_pressure.plot_png",
+        "sources_say": [
+          {
+            "value": "TIF = pre-drill 'ESTIMATE' of anticipated mud weights and frac pressures (no pore pressure curve)",
+            "where": "S5 [30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF]",
+            "files": [
+              "30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF"
+            ]
+          },
+          {
+            "value": "No pore-pressure figure in the final well report or mud report (figures: location map, mooring, drilling progress Fig A2, time distribution, fish diagram, abandonment sketch)",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] / S2 [30_7-1_30-07-01_PB-707-1586.PDF] JSON figure_details",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF",
+              "30_7-1_30-07-01_PB-707-1586.PDF"
+            ]
+          }
+        ],
+        "used": "Exported the TIF as the only (closest) pore-pressure-type plot, labelled pre-drill estimate",
+        "reason": "Only pressure-vs-depth plot available; it is a planning prognosis, not measured pore pressure.",
+        "confidence": "high",
+        "review": "no",
+        "source_files": [
+          "30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF",
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF"
+        ]
+      },
+      {
+        "id": "D18",
+        "type": "interpretation",
+        "field": "strength_tests.planned_frac_gradient",
+        "sources_say": [
+          {
+            "value": "Frac pressure points labelled ~1,75 at ~750 m, 1.79 at ~2600 m, 2.28 at ~3800 m (equ. mud wt sp.gr)",
+            "where": "S5 [30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF] plot labels (handwritten/hand-drawn)",
+            "files": [
+              "30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF"
+            ]
+          },
+          {
+            "value": "Frac Gradient column blank",
+            "where": "S3 [30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX] / S4 [30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX] [XLSX sheet 5 'PP_FG_OG']",
+            "files": [
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+            ],
+            "xlsx_sheets": [
+              {
+                "sheet": "PP_FG_OG",
+                "sheet_number": 5
+              }
+            ]
+          }
+        ],
+        "used": "Plot label values recorded as planned frac gradient, used_as_measured=false",
+        "reason": "Read visually from a low-resolution 1-bit scan; depths approximate; 1,75 label poorly legible.",
+        "confidence": "low",
+        "review": "yes",
+        "source_files": [
+          "30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+        ]
+      },
+      {
+        "id": "D19",
+        "type": "data_quality",
+        "field": "pore_pressure / strength_tests",
+        "sources_say": [
+          {
+            "value": "'No logging performed'; well abandoned before 13 3/8\" casing so no LOT/FIT",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 19 printed 9",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "'No logs run in this well - no data available'",
+            "where": "S8 [30_7-1_6567.REP]",
+            "files": [
+              "30_7-1_6567.REP"
+            ]
+          },
+          {
+            "value": "QC report steps all NULL",
+            "where": "S7 [30_7-1_6567.QC]",
+            "files": [
+              "30_7-1_6567.QC"
+            ]
+          },
+          {
+            "value": "No RFT/LOT/FIT/DST sheets; only REF_ lookup tables",
+            "where": "S3 [30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX] / S4 [30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX] [XLSX sheets 1-21]",
+            "files": [
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+            ],
+            "xlsx_sheets": [
+              {
+                "sheet": "REF_LOT_FIT_MINIFRAC",
+                "sheet_number": 10
+              }
+            ]
+          },
+          {
+            "value": "No test or pressure readings in mud reports",
+            "where": "S2 [30_7-1_30-07-01_PB-707-1586.PDF]",
+            "files": [
+              "30_7-1_30-07-01_PB-707-1586.PDF"
+            ]
+          }
+        ],
+        "used": "No measured pore pressure points and no strength tests recorded; note added; mud weight and loss events are the only pressure indicators",
+        "reason": "No source contains formation-pressure measurements or leak-off tests.",
+        "confidence": "high",
+        "review": "no",
+        "source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+          "30_7-1_6567.QC",
+          "30_7-1_6567.REP"
+        ]
+      },
+      {
+        "id": "D20",
+        "type": "interpretation",
+        "field": "meta.well",
+        "sources_say": [
+          {
+            "value": "30/7-1",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] title; S3 [30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX] / S4 [30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX] Wellbore Name",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF",
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+            ],
+            "xlsx_sheets": [
+              {
+                "sheet": "WELL_HEADER",
+                "sheet_number": 6
+              }
+            ]
+          },
+          {
+            "value": "30/7-1X (Well Name)",
+            "where": "S3 [30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX] / S4 [30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX] [XLSX sheet 6 'WELL_HEADER']; S8 [30_7-1_6567.REP]",
+            "files": [
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+              "30_7-1_6567.REP"
+            ],
+            "xlsx_sheets": [
+              {
+                "sheet": "WELL_HEADER",
+                "sheet_number": 6
+              }
+            ]
+          },
+          {
+            "value": "30/7-1A",
+            "where": "S2 [30_7-1_30-07-01_PB-707-1586.PDF] pdf_page 1 cover and pdf_page 18 mud recap",
+            "files": [
+              "30_7-1_30-07-01_PB-707-1586.PDF"
+            ]
+          },
+          {
+            "value": "30-07-01 (file name), UWI 6567",
+            "where": "file names 30_7-1_30-07-01_PB-706-0373.PDF, 30_7-1_6567DEV.TXT",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF",
+              "30_7-1_6567DEV.TXT"
+            ]
+          }
+        ],
+        "used": "Well 30/7-1 (all variants refer to the same wellbore; X = junked & abandoned, A = mud contractor label)",
+        "reason": "Same operator, rig, dates and depths in all documents; NPD UWI 6567 used in all database/log files.",
+        "confidence": "high",
+        "review": "no",
+        "source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+          "30_7-1_6567DEV.TXT",
+          "30_7-1_6567.REP"
+        ]
+      },
+      {
+        "id": "D21",
+        "type": "conflict",
+        "field": "well_design.location",
+        "sources_say": [
+          {
+            "value": "60 29' 27,59\" N, 02 01' 34,59\" E",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 7 Table 1",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "60 29' 27,59\" N, 02 01' 34,49\" E",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 15, 43, 44",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "60 29' 28\" N (60.49111111), 2 01' 34\" E (2.02611111)",
+            "where": "S3 [30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX] / S4 [30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX] [XLSX sheet 6 'WELL_HEADER']",
+            "files": [
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+            ],
+            "xlsx_sheets": [
+              {
+                "sheet": "WELL_HEADER",
+                "sheet_number": 6
+              }
+            ]
+          },
+          {
+            "value": "UTM N 6706648.06 E 446491.8",
+            "where": "S6 [30_7-1_6567DEV.TXT]",
+            "files": [
+              "30_7-1_6567DEV.TXT"
+            ]
+          }
+        ],
+        "used": "60 29' 27,59\" N, 02 01' 34,49\" E (report figures, majority)",
+        "reason": "Three report pages give 34,49; Table 1 34,59 is a typo; database rounds to whole seconds.",
+        "confidence": "medium",
+        "review": "no",
+        "source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+          "30_7-1_6567DEV.TXT"
+        ]
+      },
+      {
+        "id": "D22",
+        "type": "conflict",
+        "field": "well_design.dates.notes",
+        "sources_say": [
+          {
+            "value": "rig moved 50 ft east for new spud",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 17 and 27; Fig A2 'Skid rig 50 ft'",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "7/6 'move rig 22 m'",
+            "where": "S2 [30_7-1_30-07-01_PB-707-1586.PDF] pdf_page 3",
+            "files": [
+              "30_7-1_30-07-01_PB-707-1586.PDF"
+            ]
+          }
+        ],
+        "used": "50 ft (report)",
+        "reason": "Operator's report; minor operational detail, not used in pressure analysis.",
+        "confidence": "medium",
+        "review": "no",
+        "source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF"
+        ]
+      },
+      {
+        "id": "D23",
+        "type": "interpretation",
+        "field": "mud_weight / incidents depth units from mud contractor report",
+        "sources_say": [
+          {
+            "value": "Mud recap column header 'DEPTH (ft)' with handwritten 'Metres' under it; entries 345, 434, 679, 949, 991",
+            "where": "S2 [30_7-1_30-07-01_PB-707-1586.PDF] pdf_page 18-19",
+            "files": [
+              "30_7-1_30-07-01_PB-707-1586.PDF"
+            ]
+          },
+          {
+            "value": "'Drill to 894ft' in text where other depths are m",
+            "where": "S2 [30_7-1_30-07-01_PB-707-1586.PDF] pdf_page 7",
+            "files": [
+              "30_7-1_30-07-01_PB-707-1586.PDF"
+            ]
+          },
+          {
+            "value": "'TOTAL DEPTH 1371 FEET'; 'P&A @ 1371'",
+            "where": "S2 [30_7-1_30-07-01_PB-707-1586.PDF] pdf_page 2 and 19",
+            "files": [
+              "30_7-1_30-07-01_PB-707-1586.PDF"
+            ]
+          }
+        ],
+        "used": "Depths in the mud contractor report treated as metres MD RKB (they match report depths); 1371 treated as feet (~418 m, fish/P&A depth) and not used as TD",
+        "reason": "Depth values coincide with metre depths in the final well report; 1371 ft equals the stuck point area (420 m).",
+        "confidence": "medium",
+        "review": "yes",
+        "source_files": [
+          "30_7-1_30-07-01_PB-707-1586.PDF"
+        ]
+      },
+      {
+        "id": "D24",
+        "type": "data_quality",
+        "field": "data_quality.documents[1] (S2 [30_7-1_30-07-01_PB-707-1586.PDF])",
+        "sources_say": [
+          {
+            "value": "pdf_pages 12-19 handwritten forms; OCR garbled (p17 nonsense math, p18 repeated 'DOOR', p19 repeated 'fishing gear')",
+            "where": "S2 [30_7-1_30-07-01_PB-707-1586.PDF] [JSON OCR]",
+            "files": [
+              "30_7-1_30-07-01_PB-707-1586.JSON"
+            ]
+          }
+        ],
+        "used": "Mud recap values read from rendered PDF pages (PyMuPDF, 110 dpi) instead of OCR",
+        "reason": "OCR not reliable for handwritten tables.",
+        "confidence": "medium",
+        "review": "yes",
+        "source_files": [
+          "30_7-1_30-07-01_PB-707-1586.PDF",
+          "30_7-1_30-07-01_PB-707-1586.JSON"
+        ]
+      },
+      {
+        "id": "D25",
+        "type": "data_quality",
+        "field": "well_design.total_depth.tvd_m",
+        "sources_say": [
+          {
+            "value": "TD TVD RKB blank; value '1024' appears in Status Code column next to Status 'JA'",
+            "where": "S3 [30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX] / S4 [30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX] [XLSX sheet 6 'WELL_HEADER']",
+            "files": [
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+            ],
+            "xlsx_sheets": [
+              {
+                "sheet": "WELL_HEADER",
+                "sheet_number": 6
+              }
+            ]
+          },
+          {
+            "value": "Casing Depth TVD MSL blank; PP_FG_OG TVD MSL = 0",
+            "where": "S3 [30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX] / S4 [30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX] [XLSX sheets 2 and 5]",
+            "files": [
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+            ],
+            "xlsx_sheets": [
+              {
+                "sheet": "CASING_POINTS",
+                "sheet_number": 2
+              },
+              {
+                "sheet": "PP_FG_OG",
+                "sheet_number": 5
+              }
+            ]
+          },
+          {
+            "value": "MeasTVD column 0 for all stations; inclinations 0-0.75 deg",
+            "where": "S6 [30_7-1_6567DEV.TXT]",
+            "files": [
+              "30_7-1_6567DEV.TXT"
+            ]
+          }
+        ],
+        "used": "tvd_m = null (not reported); well is near vertical (max 3/4 deg) so TVD ~ MD, but no TVD value is invented; '1024' not used",
+        "reason": "No source gives TVD; '1024' is unexplained (likely a code/shifted field).",
+        "confidence": "medium",
+        "review": "yes",
+        "source_files": [
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+          "30_7-1_6567DEV.TXT"
+        ]
+      },
+      {
+        "id": "D26",
+        "type": "assumption",
+        "field": "meta.conventions.depth_reference",
+        "sources_say": [
+          {
+            "value": "All report depths 'm RKB' (e.g. 'stuck with bit at 420 m RKB', 'Depth (m) RKB' axis)",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 17, 44",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "Depth MD RKB columns",
+            "where": "S3 [30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX] / S4 [30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX] [XLSX sheets 2-4]",
+            "files": [
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+              "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+            ],
+            "xlsx_sheets": [
+              {
+                "sheet": "CASING_POINTS",
+                "sheet_number": 2
+              },
+              {
+                "sheet": "MUD_WEIGHT",
+                "sheet_number": 4
+              }
+            ]
+          }
+        ],
+        "used": "All depths are MD m RKB unless stated",
+        "reason": "Explicitly stated in report and database headers.",
+        "confidence": "high",
+        "review": "no",
+        "source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+        ]
+      },
+      {
+        "id": "D27",
+        "type": "interpretation",
+        "field": "mud_weight.cross_checks.fig_a2_mud_wt_column",
+        "sources_say": [
+          {
+            "value": "Fig A2 'MUD WT SP.GR' column handwritten values approx. 1.0, 1.08, 1.02, 1.06, 1.04/1.06, 1.09, 1.10, 1.08 (read from rendered page)",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 44 Fig A2",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "Table A.7 values 1,06-1,14",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 39",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          }
+        ],
+        "used": "Fig A2 values listed as cross-check only; Table A.7 used for by_depth",
+        "reason": "Figure column is a schematic with uncertain depth placement; table is explicit.",
+        "confidence": "medium",
+        "review": "no",
+        "source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF"
+        ]
+      },
+      {
+        "id": "D28",
+        "type": "conflict",
+        "field": "geology.stratigraphy",
+        "sources_say": [
+          {
+            "value": "'No stratigraphic studies have been carried out. The formations penetrated are probably Recent to Miocene in age.'",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 49 Section B",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "Stratigraphy column: Pleistocene to Miocene to ~740 m, Oligocene below to TD",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 44 Fig A2",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "'No logs have been run, lithology therefore based on sample cuttings description'",
+            "where": "S8 [30_7-1_6567.REP]",
+            "files": [
+              "30_7-1_6567.REP"
+            ]
+          }
+        ],
+        "used": "No formation tops recorded; both age statements kept as text; lithology intervals from Section B",
+        "reason": "Ages are unconfirmed (no biostrat/logs); Fig A2 boundary depth only read approximately from the plot.",
+        "confidence": "low",
+        "review": "yes",
+        "source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_6567.REP"
+        ]
+      },
+      {
+        "id": "D29",
+        "type": "data_quality",
+        "field": "well_design.deviation",
+        "sources_say": [
+          {
+            "value": "Totco: 197 m 0, 346 m 3/4, 405 m 1/4, 472 m 0, 688 m 0, 894 m 1/4 deg",
+            "where": "S1 [30_7-1_30-07-01_PB-706-0373.PDF] pdf_page 21 Table A.4",
+            "files": [
+              "30_7-1_30-07-01_PB-706-0373.PDF"
+            ]
+          },
+          {
+            "value": "Same stations; MeasTVD 0",
+            "where": "S6 [30_7-1_6567DEV.TXT]",
+            "files": [
+              "30_7-1_6567DEV.TXT"
+            ]
+          }
+        ],
+        "used": "Deviation table from report, confirmed by DEV.TXT; no azimuth/TVD",
+        "reason": "Sources agree.",
+        "confidence": "high",
+        "review": "no",
+        "source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_6567DEV.TXT"
+        ]
+      }
+    ],
+    "needs_manual_check": [
+      {
+        "item": "Lost circulation depth 358 m (report) vs 368 m (HQPD)",
+        "decision_ref": [
+          "D10"
+        ],
+        "decision_source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+        ]
+      },
+      {
+        "item": "500 bbl loss at ~943 m: formation loss vs riser leak",
+        "decision_ref": [
+          "D12"
+        ],
+        "decision_source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF"
+        ]
+      },
+      {
+        "item": "Planned frac gradient labels read from 1-bit TIF (1,75 poorly legible; depths approximate)",
+        "decision_ref": [
+          "D18"
+        ],
+        "decision_source_files": [
+          "30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+        ]
+      },
+      {
+        "item": "Handwritten ppg mud recap values (S2 [30_7-1_30-07-01_PB-707-1586.PDF] pdf_pages 18-19) partly illegible",
+        "decision_ref": [
+          "D15",
+          "D24"
+        ],
+        "decision_source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+          "30_7-1_30-07-01_PB-707-1586.JSON"
+        ]
+      },
+      {
+        "item": "WELL_HEADER '1024' value / blank TD TVD",
+        "decision_ref": [
+          "D25"
+        ],
+        "decision_source_files": [
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+          "30_7-1_6567DEV.TXT"
+        ]
+      },
+      {
+        "item": "Stratigraphic ages (Miocene vs Oligocene at TD) unconfirmed",
+        "decision_ref": [
+          "D28"
+        ],
+        "decision_source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_6567.REP"
+        ]
+      },
+      {
+        "item": "Depth unit of mud contractor report (ft label vs metre values; 1371 ft)",
+        "decision_ref": [
+          "D23"
+        ],
+        "decision_source_files": [
+          "30_7-1_30-07-01_PB-707-1586.PDF"
+        ]
+      }
+    ],
+    "not_found": [
+      {
+        "item": "Measured pore pressure (RFT/FMT/MDT)",
+        "files_checked": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-706-0373.JSON",
+          "30_7-1_30-07-01_PB-707-1586.PDF",
+          "30_7-1_30-07-01_PB-707-1586.JSON",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.CSV",
+          "30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF",
+          "30_7-1_6567DEV.TXT",
+          "30_7-1_6567.QC",
+          "30_7-1_6567.REP"
+        ],
+        "note": "No wireline run ('No logging performed'); no RFT sheet in HQPD"
+      },
+      {
+        "item": "DST / production test",
+        "files_checked": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+        ],
+        "note": "Well junked & abandoned"
+      },
+      {
+        "item": "LOT / FIT / XLOT / minifrac",
+        "files_checked": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+        ],
+        "note": "Only REF_LOT_FIT_MINIFRAC lookup sheet; no test recorded"
+      },
+      {
+        "item": "Wireline / LAS / ASC logs",
+        "files_checked": [
+          "30_7-1_6567.QC",
+          "30_7-1_6567.REP",
+          "30_7-1_30-07-01_PB-706-0373.PDF"
+        ],
+        "note": "S8 [30_7-1_6567.REP]: 'No logs run in this well - no data available'"
+      },
+      {
+        "item": "Formation tops",
+        "files_checked": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+          "30_7-1_6567.REP"
+        ],
+        "note": "No stratigraphic studies"
+      },
+      {
+        "item": "Kicks / shallow gas / connection or trip gas",
+        "files_checked": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-706-0373.JSON",
+          "30_7-1_30-07-01_PB-707-1586.PDF",
+          "30_7-1_30-07-01_PB-707-1586.JSON"
+        ],
+        "note": "No kick or gas event reported; no mud-logging gas data"
+      },
+      {
+        "item": "Overburden gradient / temperature data",
+        "files_checked": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+        ],
+        "note": "PP_FG_OG overburden column empty"
+      },
+      {
+        "item": "TVD values",
+        "files_checked": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+          "30_7-1_6567DEV.TXT"
+        ],
+        "note": "Near-vertical well; TVD columns blank or 0"
+      },
+      {
+        "item": "Dates for mud weight samples",
+        "files_checked": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX"
+        ],
+        "note": "HQPD comment 'No dates given.'; dates only in S2 [30_7-1_30-07-01_PB-707-1586.PDF] recap"
+      },
+      {
+        "item": "Drilling parameters (d-exponent etc.)",
+        "files_checked": [
+          "30_7-1_6567.REP",
+          "30_7-1_30-07-01_PB-706-0373.PDF"
+        ],
+        "note": "'Due to controlled drilling no reliable drilling parameters were obtained'"
+      }
+    ],
+    "documents": [
+      {
+        "id": "S1",
+        "file": "30_7-1_30-07-01_PB-706-0373.PDF",
+        "file_also": "30_7-1_30-07-01_PB-706-0373.JSON",
+        "pages": 127,
+        "ocr_condition": "excellent overall: 110 reliable, 9 acceptable, 7 figure-dominated, 1 uncertain (pdf_page 13, rotated)",
+        "issues": [
+          "OCR '69 days' for fishing (6.896 days in Table A.3)",
+          "Fig A2 OCR '1097 m' (rendered page shows 1007m)",
+          "Pages 50-127 survey/navigation appendices (not relevant)"
+        ],
+        "decision_ref": [
+          "D14",
+          "D7"
+        ],
+        "decision_source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+          "30_7-1_30-07-01_PB-706-0373.JSON"
+        ]
+      },
+      {
+        "id": "S2",
+        "file": "30_7-1_30-07-01_PB-707-1586.PDF",
+        "file_also": "30_7-1_30-07-01_PB-707-1586.JSON",
+        "pages": 19,
+        "ocr_condition": "pages 1-11 typed, good; pages 12-19 handwritten forms with heavily garbled OCR (10 reliable, 6 acceptable, 3 figure-dominated by score)",
+        "issues": [
+          "Well labelled 30/7-1A",
+          "Depth column labelled ft though values in m",
+          "p17-19 OCR nonsense; read from rendered images"
+        ],
+        "decision_ref": [
+          "D24",
+          "D23",
+          "D20"
+        ],
+        "decision_source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+          "30_7-1_6567DEV.TXT",
+          "30_7-1_6567.REP",
+          "30_7-1_30-07-01_PB-707-1586.JSON"
+        ]
+      },
+      {
+        "id": "S3",
+        "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+        "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+        "ocr_condition": "n/a (database)",
+        "issues": [
+          "PP_FG_OG rows duplicated, TVD 0, prognosis only",
+          "LOST_CIRCULATION depth 368 m"
+        ],
+        "decision_ref": [
+          "D16",
+          "D10"
+        ],
+        "decision_source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF"
+        ]
+      },
+      {
+        "id": "S4",
+        "file": "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+        "file_also": "30_7-1_FM_PRESS_COMPUTED_HQPD_2.CSV",
+        "ocr_condition": "n/a (database)",
+        "issues": [
+          "Identical data to HQPD_1"
+        ],
+        "decision_ref": [
+          "D2"
+        ],
+        "decision_source_files": [
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.CSV",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.CSV"
+        ]
+      },
+      {
+        "id": "S5",
+        "file": "30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF",
+        "ocr_condition": "1-bit scan 1655x2771, legible; handwritten labels partly hard to read",
+        "issues": [
+          "Pre-drill estimate, not measured"
+        ],
+        "decision_ref": [
+          "D17",
+          "D18"
+        ],
+        "decision_source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_30-07-01_PB-707-1586.PDF",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_1.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_HQPD_2.XLSX",
+          "30_7-1_FM_PRESS_COMPUTED_MD_EWL_PLOT_1.TIF"
+        ]
+      },
+      {
+        "id": "S6",
+        "file": "30_7-1_6567DEV.TXT",
+        "ocr_condition": "clean text",
+        "issues": [
+          "MeasTVD column 0"
+        ],
+        "decision_ref": [
+          "D29"
+        ],
+        "decision_source_files": [
+          "30_7-1_30-07-01_PB-706-0373.PDF",
+          "30_7-1_6567DEV.TXT"
+        ]
+      },
+      {
+        "id": "S7",
+        "file": "30_7-1_6567.QC",
+        "ocr_condition": "clean text",
+        "issues": [
+          "All QC steps NULL (no logs)"
+        ]
+      },
+      {
+        "id": "S8",
+        "file": "30_7-1_6567.REP",
+        "ocr_condition": "clean text",
+        "issues": [
+          "States no logs run"
+        ]
+      }
+    ]
+  }
+}
