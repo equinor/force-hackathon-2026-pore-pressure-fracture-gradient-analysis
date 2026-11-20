@@ -12,12 +12,20 @@ Pore pressure prognosis is a key subsurface task that happens prior to the drill
 
 We aim to challenge the existing process where a singular reference well, and its associated data, often closely spatially located, plus the geoscientists personal biases and opinions, is used to create the pore pressure prognosis.  In this hackathon we will attempt to use vibe coding and agentic capabilities to include more data from regional understanding, providing 1) transparent and easy to identify sources of information, either from reports or from previous well data acquisition, 2) Use this data to create uncertainty span on the fracture gradient, and pore pressure gradient.  3) Flag areas of high uncertainty and transparently say why that uncertainty is present, for example data quality.
 
+## Running the conversion tools
 
+The extracted well JSON files are in `extracted_data/`.
 
+From the repository root, run the conversion for all wells with:
 
+```bash
+python -X utf8 tools/run_all.py
+```
 
+The tools add converted depth, mud-weight, pressure-gradient, and pressure values while preserving the original fields. Results are written to `converted_output/`.
 
+To convert one well only, pass its filename (without `.json`):
 
-
-
-
+```bash
+python -X utf8 tools/calc_well.py 30_7-1
+```
