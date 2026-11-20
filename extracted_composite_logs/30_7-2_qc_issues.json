@@ -1,0 +1,44 @@
+[
+  {
+    "issue": {
+      "name": "Enlarged hole (caliper)",
+      "description": "8.5% of open-hole density samples have caliper > bit size + 1.5 in (RHOB unreliable). 12 intervals >= 1 m; largest (TVD MSL): 1625-1664 m (max 2.97 in over bit); 1023-1056 m (max 3.08 in over bit); 1438-1462 m (max 3.04 in over bit); 1418-1433 m (max 3.06 in over bit). Bit size comes from the Factpages hole-section table. Flagged samples are nulled in density_rhob_qc."
+    }
+  },
+  {
+    "issue": {
+      "name": "Large density correction",
+      "description": "1.1% of open-hole density samples have |DRHO| > 0.1 g/cm3 (poor pad contact / mudcake); 17.2% of them coincide with caliper washouts. Largest (TVD MSL): 1662-1670 m (max 0.13 g/cm3); 2565-2571 m (max 0.50 g/cm3); 1044-1046 m (max 0.12 g/cm3); 2193-2195 m (max 0.10 g/cm3). Flagged samples are nulled in density_rhob_qc."
+    }
+  },
+  {
+    "issue": {
+      "name": "Caliper incomplete",
+      "description": "No caliper over 26.8% of the open-hole logged samples (TVD MSL: 382-973 m). Hole condition is unknown there."
+    }
+  },
+  {
+    "issue": {
+      "name": "Sonic cycle skips / out-of-range / flat-line",
+      "description": "108 spike samples (cycle skips), 497 outside 40-240 us/ft and 3949 flat-line or steel arrival samples (28.1% of open-hole sonic); removed from sonic_dt_qc. Flat/steel intervals (TVD MSL): 459-622 m; 382-456 m; 980-1013 m; 894-925 m."
+    }
+  },
+  {
+    "issue": {
+      "name": "Sonic in severely enlarged hole",
+      "description": "1.4% of open-hole sonic samples have caliper > bit + 3.0 in (sonic travel time unreliable); removed from sonic_dt_qc."
+    }
+  },
+  {
+    "issue": {
+      "name": "Resistivity flat-line",
+      "description": "66 samples are straight-line (interpolated / non-responding) deep resistivity; removed from resistivity_*_qc. Intervals (TVD MSL): 2563-2573 m."
+    }
+  },
+  {
+    "issue": {
+      "name": "Resistivity starts deep",
+      "description": "Deep resistivity is only available below 997 m MD (974 m TVD MSL); the shallow section has no resistivity."
+    }
+  }
+]

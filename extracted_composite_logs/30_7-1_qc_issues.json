@@ -1,0 +1,8 @@
+[
+  {
+    "issue": {
+      "name": "No digital composite log",
+      "description": "The consolidation report (.REP) states: 'No logs run in this well - no data available.' No TVD/density/sonic/resistivity curves can be extracted; only tops are reported."
+    }
+  }
+]

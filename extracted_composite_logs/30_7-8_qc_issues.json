@@ -1,0 +1,56 @@
+[
+  {
+    "issue": {
+      "name": "Enlarged hole (caliper)",
+      "description": "63.9% of open-hole density samples have caliper > bit size + 1.5 in (RHOB unreliable). 59 intervals >= 1 m; largest (TVD MSL): 2623-3529 m (max 6.09 in over bit); 3708-4030 m (max 9.48 in over bit); 1483-1745 m (max 4.35 in over bit); 2194-2318 m (max 4.38 in over bit). Bit size comes from the Factpages hole-section table. Flagged samples are nulled in density_rhob_qc."
+    }
+  },
+  {
+    "issue": {
+      "name": "Large density correction",
+      "description": "0.7% of open-hole density samples have |DRHO| > 0.1 g/cm3 (poor pad contact / mudcake); 58.2% of them coincide with caliper washouts. Largest (TVD MSL): 927-935 m (max 1.76 g/cm3); 2683-2691 m (max 0.15 g/cm3); 2675-2679 m (max 0.11 g/cm3); 2670-2673 m (max 0.15 g/cm3). Flagged samples are nulled in density_rhob_qc."
+    }
+  },
+  {
+    "issue": {
+      "name": "Density out of physical range",
+      "description": "61 samples outside 1.4-3.1 g/cm3; removed from density_rhob_qc."
+    }
+  },
+  {
+    "issue": {
+      "name": "Caliper incomplete",
+      "description": "No caliper over 15.5% of the open-hole logged samples (TVD MSL: 191-926 m). Hole condition is unknown there."
+    }
+  },
+  {
+    "issue": {
+      "name": "Sonic cycle skips / out-of-range / flat-line",
+      "description": "376 spike samples (cycle skips), 0 outside 40-240 us/ft and 597 flat-line or steel arrival samples (3.2% of open-hole sonic); removed from sonic_dt_qc. Flat/steel intervals (TVD MSL): 3890-3925 m; 2607-2622 m; 4777-4788 m; 942-950 m."
+    }
+  },
+  {
+    "issue": {
+      "name": "Sonic in severely enlarged hole",
+      "description": "31.3% of open-hole sonic samples have caliper > bit + 3.0 in (sonic travel time unreliable); removed from sonic_dt_qc."
+    }
+  },
+  {
+    "issue": {
+      "name": "Resistivity flat-line",
+      "description": "26 samples are straight-line (interpolated / non-responding) deep resistivity; removed from resistivity_*_qc. Intervals (TVD MSL): 4392-4396 m."
+    }
+  },
+  {
+    "issue": {
+      "name": "Data in casing / above seabed",
+      "description": "771 samples lie above the first casing shoe (215 m MD) or seabed; they are not formation measurements and are masked in the *_qc curves."
+    }
+  },
+  {
+    "issue": {
+      "name": "Survey does not cover the logged interval",
+      "description": "Logs reach 4837 m MD but the survey ends at 4082 m MD; TVD below is anchored to the re-entry TD."
+    }
+  }
+]
