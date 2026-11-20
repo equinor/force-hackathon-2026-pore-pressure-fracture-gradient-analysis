@@ -1,0 +1,76 @@
+{
+  "nct_method": "sonic-departure heuristic, followed by log-linear sonic fit",
+  "nct_by_well": [
+    {
+      "well_id": "SYN-01",
+      "samples": 751,
+      "fit_window_tvd_m": [
+        300.0,
+        1800.0
+      ],
+      "ln_dt_intercept": 5.131869159147718,
+      "slope_per_m": -0.0002400000003444878,
+      "r_squared": 0.9999999999999997,
+      "detected_departure_tvd_m": 2154.0,
+      "baseline_depth_m": 500.0,
+      "baseline_noise_log_dt": 2.317957526187797e-09,
+      "departure_threshold_log_dt": 0.005,
+      "selection_status": "sonic_departure_detected_review_interpretation",
+      "review_note": "A sustained sonic departure was detected; its cause may be pressure, lithology or data quality. Review against geological and drilling evidence."
+    },
+    {
+      "well_id": "SYN-02",
+      "samples": 751,
+      "fit_window_tvd_m": [
+        300.0,
+        1800.0
+      ],
+      "ln_dt_intercept": 5.148676277191598,
+      "slope_per_m": -0.00024999999998365436,
+      "r_squared": 0.9999999999999997,
+      "detected_departure_tvd_m": 2146.0,
+      "baseline_depth_m": 500.0,
+      "baseline_noise_log_dt": 2.264458034417771e-09,
+      "departure_threshold_log_dt": 0.005,
+      "selection_status": "sonic_departure_detected_review_interpretation",
+      "review_note": "A sustained sonic departure was detected; its cause may be pressure, lithology or data quality. Review against geological and drilling evidence."
+    },
+    {
+      "well_id": "SYN-03",
+      "samples": 751,
+      "fit_window_tvd_m": [
+        300.0,
+        1800.0
+      ],
+      "ln_dt_intercept": 5.1098902523151875,
+      "slope_per_m": -0.000230000000064222,
+      "r_squared": 0.9999999999999996,
+      "detected_departure_tvd_m": 2340.0,
+      "baseline_depth_m": 500.0,
+      "baseline_noise_log_dt": 2.222255484163327e-09,
+      "departure_threshold_log_dt": 0.005,
+      "selection_status": "sonic_departure_detected_review_interpretation",
+      "review_note": "A sustained sonic departure was detected; its cause may be pressure, lithology or data quality. Review against geological and drilling evidence."
+    },
+    {
+      "well_id": "SYN-04",
+      "samples": 751,
+      "fit_window_tvd_m": [
+        300.0,
+        1800.0
+      ],
+      "ln_dt_intercept": 5.1374402037748546,
+      "slope_per_m": -0.0002599999998811427,
+      "r_squared": 0.9999999999999997,
+      "detected_departure_tvd_m": 2442.0,
+      "baseline_depth_m": 500.0,
+      "baseline_noise_log_dt": 2.2671667194273937e-09,
+      "departure_threshold_log_dt": 0.005,
+      "selection_status": "sonic_departure_detected_review_interpretation",
+      "review_note": "A sustained sonic departure was detected; its cause may be pressure, lithology or data quality. Review against geological and drilling evidence."
+    }
+  ],
+  "water_density_sg": 1.03,
+  "eaton_exponent": 3.0,
+  "matthews_kelly_ki": 0.6
+}
