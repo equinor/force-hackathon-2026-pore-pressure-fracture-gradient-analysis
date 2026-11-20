@@ -20,7 +20,8 @@ If well tops are available, try to extract them from the given file.
 If no document is provided, use internet search to try to get the information from the NPD Factpages.
 Use the well tops (lithostratigraphy) also in the plot.
 
-Depths should always be reported and displayed in TVD MSL. The wellbore path will be provided in another file. 
+Depths should always be reported and displayed in TVD MSL. The wellbore path will be provided in another file. Use the minimum curvature methodology to get TVD from the wellbore path file.
+
 
 
 Resampling methodology 
