@@ -1,0 +1,38 @@
+[
+  {
+    "issue": {
+      "name": "No density log",
+      "description": "Density (RHOB) and density correction (DRHO) are not recorded in the composite log; density-based QC and overburden calculations are not possible for this well."
+    }
+  },
+  {
+    "issue": {
+      "name": "Caliper incomplete",
+      "description": "No caliper over 71.2% of the open-hole logged samples (TVD MSL: 136-2506 m; 3565-3929 m). Hole condition is unknown there."
+    }
+  },
+  {
+    "issue": {
+      "name": "Sonic cycle skips / out-of-range / flat-line",
+      "description": "194 spike samples (cycle skips), 0 outside 40-240 us/ft and 279 flat-line or steel arrival samples (1.9% of open-hole sonic); removed from sonic_dt_qc. Flat/steel intervals (TVD MSL): 136-148 m; 3748-3755 m; 3922-3929 m; 3911-3918 m."
+    }
+  },
+  {
+    "issue": {
+      "name": "Resistivity flat-line",
+      "description": "62 samples are straight-line (interpolated / non-responding) deep resistivity; removed from resistivity_*_qc. Intervals (TVD MSL): 1092-1102 m."
+    }
+  },
+  {
+    "issue": {
+      "name": "Resistivity starts deep",
+      "description": "Deep resistivity is only available below 683 m MD (659 m TVD MSL); the shallow section has no resistivity."
+    }
+  },
+  {
+    "issue": {
+      "name": "Data in casing / above seabed",
+      "description": "295 samples lie above the first casing shoe (159 m MD) or seabed; they are not formation measurements and are masked in the *_qc curves."
+    }
+  }
+]

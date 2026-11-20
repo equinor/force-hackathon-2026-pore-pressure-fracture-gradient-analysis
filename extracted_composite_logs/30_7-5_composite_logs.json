@@ -1,0 +1,19 @@
+{
+ "well": "30/7-5",
+ "depth_reference": "TVD MSL (m) from minimum curvature; md_rkb = measured depth below RKB",
+ "kb_above_msl_m": 24.0,
+ "water_depth_m": 117.0,
+ "survey_source": "30_7-5_2647DEV.TXT",
+ "tops_source": "Sodir Factpages wellbore 388",
+ "tops": [
+  {
+   "unit": "NORDLAND GP",
+   "level": "GROUP",
+   "md_rkb": 141.0,
+   "tvd_rkb": 141.0,
+   "tvd_msl": 117.0,
+   "first_occurrence": true
+  }
+ ],
+ "curves": null
+}

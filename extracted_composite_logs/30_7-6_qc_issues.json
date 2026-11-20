@@ -1,0 +1,44 @@
+[
+  {
+    "issue": {
+      "name": "Enlarged hole (caliper)",
+      "description": "12.9% of open-hole density samples have caliper > bit size + 1.5 in (RHOB unreliable). 22 intervals >= 1 m; largest (TVD MSL): 2654-2729 m (max 4.54 in over bit); 2549-2622 m (max 4.88 in over bit); 1651-1677 m (max 5.08 in over bit); 2525-2544 m (max 4.90 in over bit). Bit size comes from the Factpages hole-section table. Flagged samples are nulled in density_rhob_qc."
+    }
+  },
+  {
+    "issue": {
+      "name": "Large density correction",
+      "description": "6.2% of open-hole density samples have |DRHO| > 0.1 g/cm3 (poor pad contact / mudcake); 28.3% of them coincide with caliper washouts. Largest (TVD MSL): 2517-2548 m (max 0.17 g/cm3); 3828-3845 m (max 0.18 g/cm3); 1660-1676 m (max 0.50 g/cm3); 3677-3692 m (max 0.21 g/cm3). Flagged samples are nulled in density_rhob_qc."
+    }
+  },
+  {
+    "issue": {
+      "name": "Density out of physical range",
+      "description": "32 samples outside 1.4-3.1 g/cm3; removed from density_rhob_qc."
+    }
+  },
+  {
+    "issue": {
+      "name": "Caliper incomplete",
+      "description": "No caliper over 18.4% of the open-hole logged samples (TVD MSL: 2729-3216 m; 2430-2516 m; 2622-2654 m). Hole condition is unknown there."
+    }
+  },
+  {
+    "issue": {
+      "name": "Sonic cycle skips / out-of-range / flat-line",
+      "description": "180 spike samples (cycle skips), 99 outside 40-240 us/ft and 824 flat-line or steel arrival samples (4.6% of open-hole sonic); removed from sonic_dt_qc. Flat/steel intervals (TVD MSL): 960-985 m; 727-746 m; 4072-4081 m; 2581-2588 m."
+    }
+  },
+  {
+    "issue": {
+      "name": "Sonic in severely enlarged hole",
+      "description": "10.9% of open-hole sonic samples have caliper > bit + 3.0 in (sonic travel time unreliable); removed from sonic_dt_qc."
+    }
+  },
+  {
+    "issue": {
+      "name": "Resistivity flat-line",
+      "description": "119 samples are straight-line (interpolated / non-responding) deep resistivity; removed from resistivity_*_qc. Intervals (TVD MSL): 721-741 m."
+    }
+  }
+]

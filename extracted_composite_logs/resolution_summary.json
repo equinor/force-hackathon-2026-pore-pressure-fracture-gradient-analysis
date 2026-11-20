@@ -1,0 +1,1233 @@
+[
+ {
+  "well": "30/7-1",
+  "has_logs": false
+ },
+ {
+  "well": "30/7-2",
+  "has_logs": true,
+  "md_sampling_m": {
+   "median": 0.1523,
+   "nominal": 0.1524,
+   "nominal_in_ft": 0.5,
+   "samples": 14461,
+   "breaks_gt_0.002m": 0,
+   "note": "uniform 0.5 ft sampling; deviations of a few 1e-4 m are float32 rounding of the depth channel"
+  },
+  "tvd_sampling_m": {
+   "median": 0.1523,
+   "min": 0.1518,
+   "max": 0.1528,
+   "note": "TVD spacing = MD spacing x cos(inclination); it shrinks in the deviated sections"
+  },
+  "survey": {
+   "source": "30_7-2_2237DEV.ASC",
+   "stations": 18,
+   "median_station_spacing_m": 132.0,
+   "note": "TVD is interpolated (minimum curvature) between stations, so its true resolution is the station spacing"
+  },
+  "curve_sets": [
+   {
+    "samples": 16398,
+    "md_from": 110.1,
+    "md_to": 2609.0,
+    "mnemonics": [
+     "HDRH",
+     "HPHI",
+     "HRHO",
+     "HCAL",
+     "HDT",
+     "HGR",
+     "HRS",
+     "HRD",
+     "HRM",
+     "ILD",
+     "SN",
+     "SP"
+    ]
+   },
+   {
+    "samples": 16398,
+    "md_from": 110.1,
+    "md_to": 2609.0,
+    "mnemonics": [
+     "CALI",
+     "DT",
+     "GR"
+    ]
+   },
+   {
+    "samples": 2656,
+    "md_from": 1681.0,
+    "md_to": 2085.6,
+    "mnemonics": [
+     "CALI",
+     "GR",
+     "LLD",
+     "LLS",
+     "MSFL"
+    ]
+   },
+   {
+    "samples": 13880,
+    "md_from": 479.8,
+    "md_to": 2595.0,
+    "mnemonics": [
+     "CALI",
+     "DRHO",
+     "GR",
+     "NPHI",
+     "RHOB"
+    ]
+   }
+  ],
+  "curves": {
+   "density_rhob": {
+    "unit": "g/cm3",
+    "valid_pct": 72.5,
+    "md_range_rkb": [
+     996.2,
+     2594.7
+    ],
+    "sources": [
+     {
+      "mnemonic": "HRHO",
+      "md_from": 996.2,
+      "md_to": 2594.7,
+      "samples": 10490
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 0.0
+   },
+   "density_correction_drho": {
+    "unit": "g/cm3",
+    "valid_pct": 72.5,
+    "md_range_rkb": [
+     996.2,
+     2594.8
+    ],
+    "sources": [
+     {
+      "mnemonic": "HDRH",
+      "md_from": 996.2,
+      "md_to": 2594.8,
+      "samples": 10491
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 0.0
+   },
+   "caliper": {
+    "unit": "in",
+    "valid_pct": 73.2,
+    "md_range_rkb": [
+     996.2,
+     2608.9
+    ],
+    "sources": [
+     {
+      "mnemonic": "HCAL",
+      "md_from": 996.2,
+      "md_to": 2608.9,
+      "samples": 10583
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 0.1
+   },
+   "sonic_dt": {
+    "unit": "us/ft",
+    "valid_pct": 100.0,
+    "md_range_rkb": [
+     405.2,
+     2608.9
+    ],
+    "sources": [
+     {
+      "mnemonic": "DT",
+      "md_from": 405.2,
+      "md_to": 405.2,
+      "samples": 1
+     },
+     {
+      "mnemonic": "HDT",
+      "md_from": 405.3,
+      "md_to": 2608.9,
+      "samples": 14460
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 0.8
+   },
+   "resistivity_deep": {
+    "unit": "ohm.m",
+    "valid_pct": 72.9,
+    "md_range_rkb": [
+     997.2,
+     2604.0
+    ],
+    "sources": [
+     {
+      "mnemonic": "HRD",
+      "md_from": 997.2,
+      "md_to": 2604.0,
+      "samples": 10544
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 0.0
+   },
+   "resistivity_medium": {
+    "unit": "ohm.m",
+    "valid_pct": 72.7,
+    "md_range_rkb": [
+     997.4,
+     2600.3
+    ],
+    "sources": [
+     {
+      "mnemonic": "HRM",
+      "md_from": 997.4,
+      "md_to": 2600.3,
+      "samples": 10519
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 0.0
+   },
+   "resistivity_shallow": {
+    "unit": "ohm.m",
+    "valid_pct": 18.3,
+    "md_range_rkb": [
+     1681.0,
+     2083.5
+    ],
+    "sources": [
+     {
+      "mnemonic": "HRS",
+      "md_from": 1681.0,
+      "md_to": 2083.5,
+      "samples": 2642
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 0.1
+   }
+  },
+  "file": "30_7-2_2237D.LTI"
+ },
+ {
+  "well": "30/7-3",
+  "has_logs": true,
+  "md_sampling_m": {
+   "median": 0.1523,
+   "nominal": 0.1524,
+   "nominal_in_ft": 0.5,
+   "samples": 25191,
+   "breaks_gt_0.002m": 0,
+   "note": "uniform 0.5 ft sampling; deviations of a few 1e-4 m are float32 rounding of the depth channel"
+  },
+  "tvd_sampling_m": {
+   "median": 0.1523,
+   "min": 0.1521,
+   "max": 0.1528,
+   "note": "TVD spacing = MD spacing x cos(inclination); it shrinks in the deviated sections"
+  },
+  "survey": {
+   "source": "30_7-3_2238DEV.ASC",
+   "stations": 40,
+   "median_station_spacing_m": 100.0,
+   "note": "TVD is interpolated (minimum curvature) between stations, so its true resolution is the station spacing"
+  },
+  "curve_sets": [
+   {
+    "samples": 25191,
+    "md_from": 115.1,
+    "md_to": 3954.0,
+    "mnemonics": [
+     "CALI",
+     "HCAL",
+     "ILD",
+     "HRD",
+     "SFL",
+     "HRM",
+     "SP",
+     "DT",
+     "HDT",
+     "GR",
+     "HGR"
+    ]
+   }
+  ],
+  "curves": {
+   "density_rhob": {
+    "unit": "g/cm3",
+    "valid_pct": 0.0,
+    "md_range_rkb": null,
+    "sources": [],
+    "gaps_gt_20m_md": []
+   },
+   "density_correction_drho": {
+    "unit": "g/cm3",
+    "valid_pct": 0.0,
+    "md_range_rkb": null,
+    "sources": [],
+    "gaps_gt_20m_md": []
+   },
+   "caliper": {
+    "unit": "in",
+    "valid_pct": 27.6,
+    "md_range_rkb": [
+     2530.3,
+     3589.9
+    ],
+    "sources": [
+     {
+      "mnemonic": "HCAL",
+      "md_from": 2530.3,
+      "md_to": 3589.9,
+      "samples": 6954
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 0.2
+   },
+   "sonic_dt": {
+    "unit": "us/ft",
+    "valid_pct": 100.0,
+    "md_range_rkb": [
+     115.1,
+     3954.0
+    ],
+    "sources": [
+     {
+      "mnemonic": "DT",
+      "md_from": 115.1,
+      "md_to": 3954.0,
+      "samples": 3
+     },
+     {
+      "mnemonic": "HDT",
+      "md_from": 115.2,
+      "md_to": 3953.7,
+      "samples": 25188
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 0.0
+   },
+   "resistivity_deep": {
+    "unit": "ohm.m",
+    "valid_pct": 85.2,
+    "md_range_rkb": [
+     682.9,
+     3954.0
+    ],
+    "sources": [
+     {
+      "mnemonic": "HRD",
+      "md_from": 682.9,
+      "md_to": 3954.0,
+      "samples": 21465
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 0.1
+   },
+   "resistivity_medium": {
+    "unit": "ohm.m",
+    "valid_pct": 85.2,
+    "md_range_rkb": [
+     682.9,
+     3954.0
+    ],
+    "sources": [
+     {
+      "mnemonic": "HRM",
+      "md_from": 682.9,
+      "md_to": 3954.0,
+      "samples": 21465
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 0.1
+   },
+   "resistivity_shallow": {
+    "unit": "ohm.m",
+    "valid_pct": 85.2,
+    "md_range_rkb": [
+     682.9,
+     3954.0
+    ],
+    "sources": [
+     {
+      "mnemonic": "SFL",
+      "md_from": 682.9,
+      "md_to": 3954.0,
+      "samples": 21465
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 0.1
+   }
+  },
+  "file": "30_7-3_2238D.LTI"
+ },
+ {
+  "well": "30/7-4",
+  "has_logs": true,
+  "md_sampling_m": {
+   "median": 0.1524,
+   "nominal": 0.1524,
+   "nominal_in_ft": 0.5,
+   "samples": 4204,
+   "breaks_gt_0.002m": 0,
+   "note": "uniform 0.5 ft sampling; deviations of a few 1e-4 m are float32 rounding of the depth channel"
+  },
+  "tvd_sampling_m": {
+   "median": 0.1524,
+   "min": 0.1523,
+   "max": 0.1525,
+   "note": "TVD spacing = MD spacing x cos(inclination); it shrinks in the deviated sections"
+  },
+  "survey": {
+   "source": "30_7-4_WELLPATH_ORIGINAL_SURVEY_POINTS_1.ASC",
+   "stations": 10,
+   "median_station_spacing_m": 95.0,
+   "note": "TVD is interpolated (minimum curvature) between stations, so its true resolution is the station spacing"
+  },
+  "curve_sets": [
+   {
+    "samples": 4206,
+    "md_from": 138.2,
+    "md_to": 779.0,
+    "mnemonics": [
+     "DT",
+     "GR",
+     "HGR",
+     "HDT"
+    ]
+   }
+  ],
+  "curves": {
+   "density_rhob": {
+    "unit": "g/cm3",
+    "valid_pct": 0.0,
+    "md_range_rkb": null,
+    "sources": [],
+    "gaps_gt_20m_md": []
+   },
+   "density_correction_drho": {
+    "unit": "g/cm3",
+    "valid_pct": 0.0,
+    "md_range_rkb": null,
+    "sources": [],
+    "gaps_gt_20m_md": []
+   },
+   "caliper": {
+    "unit": "in",
+    "valid_pct": 0.0,
+    "md_range_rkb": null,
+    "sources": [],
+    "gaps_gt_20m_md": []
+   },
+   "sonic_dt": {
+    "unit": "us/ft",
+    "valid_pct": 100.0,
+    "md_range_rkb": [
+     138.3,
+     778.8
+    ],
+    "sources": [
+     {
+      "mnemonic": "DT",
+      "md_from": 138.3,
+      "md_to": 778.8,
+      "samples": 3
+     },
+     {
+      "mnemonic": "HDT",
+      "md_from": 138.6,
+      "md_to": 778.7,
+      "samples": 4201
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 18.5
+   },
+   "resistivity_deep": {
+    "unit": "ohm.m",
+    "valid_pct": 0.0,
+    "md_range_rkb": null,
+    "sources": [],
+    "gaps_gt_20m_md": []
+   },
+   "resistivity_medium": {
+    "unit": "ohm.m",
+    "valid_pct": 0.0,
+    "md_range_rkb": null,
+    "sources": [],
+    "gaps_gt_20m_md": []
+   },
+   "resistivity_shallow": {
+    "unit": "ohm.m",
+    "valid_pct": 0.0,
+    "md_range_rkb": null,
+    "sources": [],
+    "gaps_gt_20m_md": []
+   }
+  },
+  "file": "30_7-4_2646D.LTI"
+ },
+ {
+  "well": "30/7-5",
+  "has_logs": false
+ },
+ {
+  "well": "30/7-6",
+  "has_logs": true,
+  "md_sampling_m": {
+   "median": 0.1523,
+   "nominal": 0.1524,
+   "nominal_in_ft": 0.5,
+   "samples": 22162,
+   "breaks_gt_0.002m": 0,
+   "note": "uniform 0.5 ft sampling; deviations of a few 1e-4 m are float32 rounding of the depth channel"
+  },
+  "tvd_sampling_m": {
+   "median": 0.1523,
+   "min": 0.1509,
+   "max": 0.1528,
+   "note": "TVD spacing = MD spacing x cos(inclination); it shrinks in the deviated sections"
+  },
+  "survey": {
+   "source": "30_7-6_2239DEV.ASC",
+   "stations": 86,
+   "median_station_spacing_m": 20.0,
+   "note": "TVD is interpolated (minimum curvature) between stations, so its true resolution is the station spacing"
+  },
+  "curve_sets": [
+   {
+    "samples": 26314,
+    "md_from": 113.0,
+    "md_to": 4123.1,
+    "mnemonics": [
+     "DT",
+     "GR",
+     "HCAL",
+     "HDRH",
+     "HGR",
+     "HPHI",
+     "HRD",
+     "HRHO",
+     "HRM",
+     "HRS",
+     "ILD",
+     "SFL",
+     "SP",
+     "HDT"
+    ]
+   },
+   {
+    "samples": 5754,
+    "md_from": 3241.4,
+    "md_to": 4118.1,
+    "mnemonics": [
+     "CALI",
+     "GR",
+     "LLD",
+     "LLS",
+     "MSFL",
+     "SP",
+     "TENS"
+    ]
+   },
+   {
+    "samples": 22048,
+    "md_from": 758.2,
+    "md_to": 4118.2,
+    "mnemonics": [
+     "CALI",
+     "DRHO",
+     "GR",
+     "NPHI",
+     "RHOB",
+     "TENS"
+    ]
+   },
+   {
+    "samples": 3121,
+    "md_from": 3242.3,
+    "md_to": 3717.8,
+    "mnemonics": [
+     "GR",
+     "NPHI",
+     "TENS"
+    ]
+   }
+  ],
+  "curves": {
+   "density_rhob": {
+    "unit": "g/cm3",
+    "valid_pct": 69.8,
+    "md_range_rkb": [
+     1675.4,
+     4117.6
+    ],
+    "sources": [
+     {
+      "mnemonic": "HRHO",
+      "md_from": 1675.4,
+      "md_to": 4117.6,
+      "samples": 15460
+     }
+    ],
+    "gaps_gt_20m_md": [
+     [
+      2454.9,
+      2541.0
+     ]
+    ],
+    "repeated_value_pct": 0.0
+   },
+   "density_correction_drho": {
+    "unit": "g/cm3",
+    "valid_pct": 69.8,
+    "md_range_rkb": [
+     1675.3,
+     4117.8
+    ],
+    "sources": [
+     {
+      "mnemonic": "HDRH",
+      "md_from": 1675.3,
+      "md_to": 4117.8,
+      "samples": 15463
+     }
+    ],
+    "gaps_gt_20m_md": [
+     [
+      2455.1,
+      2541.0
+     ]
+    ],
+    "repeated_value_pct": 0.0
+   },
+   "caliper": {
+    "unit": "in",
+    "valid_pct": 81.5,
+    "md_range_rkb": [
+     758.3,
+     4118.1
+    ],
+    "sources": [
+     {
+      "mnemonic": "HCAL",
+      "md_from": 758.3,
+      "md_to": 4117.5,
+      "samples": 18004
+     },
+     {
+      "mnemonic": "CALI",
+      "md_from": 3244.5,
+      "md_to": 4118.1,
+      "samples": 49
+     }
+    ],
+    "gaps_gt_20m_md": [
+     [
+      2454.9,
+      2540.9
+     ],
+     [
+      2646.7,
+      2679.4
+     ],
+     [
+      2754.9,
+      3244.4
+     ]
+    ],
+    "repeated_value_pct": 0.1
+   },
+   "sonic_dt": {
+    "unit": "us/ft",
+    "valid_pct": 99.9,
+    "md_range_rkb": [
+     749.0,
+     4121.9
+    ],
+    "sources": [
+     {
+      "mnemonic": "DT",
+      "md_from": 749.0,
+      "md_to": 750.6,
+      "samples": 12
+     },
+     {
+      "mnemonic": "HDT",
+      "md_from": 750.8,
+      "md_to": 4121.9,
+      "samples": 22121
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 0.4
+   },
+   "resistivity_deep": {
+    "unit": "ohm.m",
+    "valid_pct": 100.0,
+    "md_range_rkb": [
+     744.6,
+     4121.9
+    ],
+    "sources": [
+     {
+      "mnemonic": "HRD",
+      "md_from": 744.6,
+      "md_to": 4121.9,
+      "samples": 22162
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 0.3
+   },
+   "resistivity_medium": {
+    "unit": "ohm.m",
+    "valid_pct": 100.0,
+    "md_range_rkb": [
+     744.6,
+     4121.9
+    ],
+    "sources": [
+     {
+      "mnemonic": "HRM",
+      "md_from": 744.6,
+      "md_to": 4121.9,
+      "samples": 22162
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 0.1
+   },
+   "resistivity_shallow": {
+    "unit": "ohm.m",
+    "valid_pct": 100.0,
+    "md_range_rkb": [
+     744.6,
+     4121.9
+    ],
+    "sources": [
+     {
+      "mnemonic": "SFL",
+      "md_from": 744.6,
+      "md_to": 4121.9,
+      "samples": 16851
+     },
+     {
+      "mnemonic": "HRS",
+      "md_from": 3241.5,
+      "md_to": 4116.2,
+      "samples": 5311
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 0.1
+   }
+  },
+  "file": "30_7-6_2239D.LTI"
+ },
+ {
+  "well": "30/7-7",
+  "has_logs": true,
+  "md_sampling_m": {
+   "median": 0.1523,
+   "nominal": 0.1524,
+   "nominal_in_ft": 0.5,
+   "samples": 28971,
+   "breaks_gt_0.002m": 0,
+   "note": "uniform 0.5 ft sampling; deviations of a few 1e-4 m are float32 rounding of the depth channel"
+  },
+  "tvd_sampling_m": {
+   "median": 0.1523,
+   "min": 0.1454,
+   "max": 0.1533,
+   "note": "TVD spacing = MD spacing x cos(inclination); it shrinks in the deviated sections"
+  },
+  "survey": {
+   "source": "30_7-7_2240DEV.ASC",
+   "stations": 153,
+   "median_station_spacing_m": 28.0,
+   "note": "TVD is interpolated (minimum curvature) between stations, so its true resolution is the station spacing"
+  },
+  "curve_sets": [
+   {
+    "samples": 32314,
+    "md_from": 128.9,
+    "md_to": 5053.4,
+    "mnemonics": [
+     "HRS",
+     "HPHI",
+     "HRHO",
+     "HDRH",
+     "HCAL",
+     "SP",
+     "ILD",
+     "TENS",
+     "SFLU",
+     "DT",
+     "HRD",
+     "HRM",
+     "HDT",
+     "HGR",
+     "GR"
+    ]
+   },
+   {
+    "samples": 2292,
+    "md_from": 4695.9,
+    "md_to": 5045.0,
+    "mnemonics": [
+     "LLS",
+     "SP",
+     "TENS",
+     "LLD",
+     "GR",
+     "MSFL",
+     "CALI"
+    ]
+   },
+   {
+    "samples": 28242,
+    "md_from": 749.5,
+    "md_to": 5053.4,
+    "mnemonics": [
+     "NPHI",
+     "RHOB",
+     "CALI",
+     "DRHO",
+     "GR",
+     "TENS"
+    ]
+   }
+  ],
+  "curves": {
+   "density_rhob": {
+    "unit": "g/cm3",
+    "valid_pct": 96.3,
+    "md_range_rkb": [
+     754.5,
+     5053.3
+    ],
+    "sources": [
+     {
+      "mnemonic": "HRHO",
+      "md_from": 754.5,
+      "md_to": 5053.3,
+      "samples": 27911
+     }
+    ],
+    "gaps_gt_20m_md": [
+     [
+      3832.6,
+      3875.1
+     ]
+    ],
+    "repeated_value_pct": 0.3
+   },
+   "density_correction_drho": {
+    "unit": "g/cm3",
+    "valid_pct": 84.9,
+    "md_range_rkb": [
+     761.7,
+     5053.3
+    ],
+    "sources": [
+     {
+      "mnemonic": "HDRH",
+      "md_from": 761.7,
+      "md_to": 5053.3,
+      "samples": 24603
+     }
+    ],
+    "gaps_gt_20m_md": [
+     [
+      2678.4,
+      3177.4
+     ],
+     [
+      3832.6,
+      3874.3
+     ]
+    ],
+    "repeated_value_pct": 0.2
+   },
+   "caliper": {
+    "unit": "in",
+    "valid_pct": 96.4,
+    "md_range_rkb": [
+     750.4,
+     5053.3
+    ],
+    "sources": [
+     {
+      "mnemonic": "HCAL",
+      "md_from": 750.4,
+      "md_to": 5053.3,
+      "samples": 27938
+     }
+    ],
+    "gaps_gt_20m_md": [
+     [
+      3832.6,
+      3874.5
+     ]
+    ],
+    "repeated_value_pct": 13.8
+   },
+   "sonic_dt": {
+    "unit": "us/ft",
+    "valid_pct": 99.9,
+    "md_range_rkb": [
+     638.4,
+     5050.5
+    ],
+    "sources": [
+     {
+      "mnemonic": "HDT",
+      "md_from": 638.4,
+      "md_to": 5050.5,
+      "samples": 28952
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 0.0
+   },
+   "resistivity_deep": {
+    "unit": "ohm.m",
+    "valid_pct": 99.9,
+    "md_range_rkb": [
+     638.3,
+     5050.5
+    ],
+    "sources": [
+     {
+      "mnemonic": "HRD",
+      "md_from": 638.3,
+      "md_to": 5050.5,
+      "samples": 28953
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 0.2
+   },
+   "resistivity_medium": {
+    "unit": "ohm.m",
+    "valid_pct": 99.9,
+    "md_range_rkb": [
+     638.9,
+     5050.4
+    ],
+    "sources": [
+     {
+      "mnemonic": "HRM",
+      "md_from": 638.9,
+      "md_to": 5050.4,
+      "samples": 28948
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 0.1
+   },
+   "resistivity_shallow": {
+    "unit": "ohm.m",
+    "valid_pct": 99.9,
+    "md_range_rkb": [
+     638.9,
+     5050.4
+    ],
+    "sources": [
+     {
+      "mnemonic": "SFLU",
+      "md_from": 638.9,
+      "md_to": 5050.4,
+      "samples": 26683
+     },
+     {
+      "mnemonic": "HRS",
+      "md_from": 4698.2,
+      "md_to": 5043.2,
+      "samples": 2265
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 0.1
+   }
+  },
+  "file": "30_7-7_2240D.LTI"
+ },
+ {
+  "well": "30/7-8",
+  "has_logs": true,
+  "md_sampling_m": {
+   "median": 0.1523,
+   "nominal": 0.1524,
+   "nominal_in_ft": 0.5,
+   "samples": 31093,
+   "breaks_gt_0.002m": 0,
+   "note": "uniform 0.5 ft sampling; deviations of a few 1e-4 m are float32 rounding of the depth channel"
+  },
+  "tvd_sampling_m": {
+   "median": 0.1523,
+   "min": 0.1515,
+   "max": 0.1538,
+   "note": "TVD spacing = MD spacing x cos(inclination); it shrinks in the deviated sections"
+  },
+  "survey": {
+   "source": "30_7-8_2648DEV.ASC",
+   "stations": 43,
+   "median_station_spacing_m": 96.0,
+   "note": "TVD is interpolated (minimum curvature) between stations, so its true resolution is the station spacing"
+  },
+  "curve_sets": [
+   {
+    "samples": 31093,
+    "md_from": 98.6,
+    "md_to": 4837.0,
+    "mnemonics": [
+     "HCAL",
+     "HDRH",
+     "HPHI",
+     "HRHO",
+     "CS",
+     "CALI",
+     "MSFL",
+     "CILD",
+     "DT",
+     "DTL",
+     "GR",
+     "HDT",
+     "HGR",
+     "HRD",
+     "HRM",
+     "HRS",
+     "ILD",
+     "SFLU",
+     "SP",
+     "TENS"
+    ]
+   },
+   {
+    "samples": 4823,
+    "md_from": 4044.2,
+    "md_to": 4779.0,
+    "mnemonics": [
+     "CALI",
+     "CS",
+     "GR",
+     "LLD",
+     "LLS",
+     "MSFL",
+     "SP",
+     "TENS"
+    ]
+   },
+   {
+    "samples": 25495,
+    "md_from": 951.7,
+    "md_to": 4837.0,
+    "mnemonics": [
+     "CALI",
+     "CS",
+     "DRHO",
+     "GR",
+     "NPHI",
+     "RHOB",
+     "TENS"
+    ]
+   },
+   {
+    "samples": 2561,
+    "md_from": 3990.3,
+    "md_to": 4380.4,
+    "mnemonics": [
+     "CGR",
+     "POTA",
+     "SGR",
+     "THOR",
+     "URAN"
+    ]
+   },
+   {
+    "samples": 2452,
+    "md_from": 3990.0,
+    "md_to": 4363.5,
+    "mnemonics": [
+     "STAB"
+    ]
+   },
+   {
+    "samples": 1194,
+    "md_from": 3550.0,
+    "md_to": 3731.8,
+    "mnemonics": [
+     "GR"
+    ]
+   }
+  ],
+  "curves": {
+   "density_rhob": {
+    "unit": "g/cm3",
+    "valid_pct": 82.0,
+    "md_range_rkb": [
+     951.7,
+     4837.0
+    ],
+    "sources": [
+     {
+      "mnemonic": "RHOB",
+      "md_from": 951.7,
+      "md_to": 4837.0,
+      "samples": 3
+     },
+     {
+      "mnemonic": "HRHO",
+      "md_from": 951.9,
+      "md_to": 4836.7,
+      "samples": 25492
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 0.0
+   },
+   "density_correction_drho": {
+    "unit": "g/cm3",
+    "valid_pct": 82.0,
+    "md_range_rkb": [
+     951.7,
+     4837.0
+    ],
+    "sources": [
+     {
+      "mnemonic": "DRHO",
+      "md_from": 951.7,
+      "md_to": 4837.0,
+      "samples": 3
+     },
+     {
+      "mnemonic": "HDRH",
+      "md_from": 951.9,
+      "md_to": 4836.7,
+      "samples": 25492
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 0.0
+   },
+   "caliper": {
+    "unit": "in",
+    "valid_pct": 82.0,
+    "md_range_rkb": [
+     951.7,
+     4837.0
+    ],
+    "sources": [
+     {
+      "mnemonic": "CALI",
+      "md_from": 951.7,
+      "md_to": 4837.0,
+      "samples": 2
+     },
+     {
+      "mnemonic": "HCAL",
+      "md_from": 951.9,
+      "md_to": 4836.9,
+      "samples": 25493
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 15.1
+   },
+   "sonic_dt": {
+    "unit": "us/ft",
+    "valid_pct": 99.5,
+    "md_range_rkb": [
+     98.6,
+     4813.7
+    ],
+    "sources": [
+     {
+      "mnemonic": "HDT",
+      "md_from": 98.6,
+      "md_to": 4813.7,
+      "samples": 30940
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 0.5
+   },
+   "resistivity_deep": {
+    "unit": "ohm.m",
+    "valid_pct": 99.5,
+    "md_range_rkb": [
+     98.6,
+     4813.9
+    ],
+    "sources": [
+     {
+      "mnemonic": "HRD",
+      "md_from": 98.6,
+      "md_to": 4813.9,
+      "samples": 30941
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 0.7
+   },
+   "resistivity_medium": {
+    "unit": "ohm.m",
+    "valid_pct": 99.5,
+    "md_range_rkb": [
+     98.6,
+     4813.9
+    ],
+    "sources": [
+     {
+      "mnemonic": "HRM",
+      "md_from": 98.6,
+      "md_to": 4813.9,
+      "samples": 30941
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 2.4
+   },
+   "resistivity_shallow": {
+    "unit": "ohm.m",
+    "valid_pct": 99.5,
+    "md_range_rkb": [
+     98.6,
+     4813.9
+    ],
+    "sources": [
+     {
+      "mnemonic": "SFLU",
+      "md_from": 98.6,
+      "md_to": 4813.9,
+      "samples": 26119
+     },
+     {
+      "mnemonic": "HRS",
+      "md_from": 4044.2,
+      "md_to": 4779.0,
+      "samples": 4822
+     }
+    ],
+    "gaps_gt_20m_md": [],
+    "repeated_value_pct": 2.5
+   }
+  },
+  "file": "30_7-8_2648D.LTI"
+ }
+]

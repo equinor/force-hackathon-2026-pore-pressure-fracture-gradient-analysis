@@ -1,0 +1,8 @@
+[
+  {
+    "issue": {
+      "name": "No digital composite log",
+      "description": "The WELL_LOG folder holds no digital LIS (.LTI) composite log (only .QC/.REP reports). No TVD/density/sonic/resistivity curves can be extracted; only tops are reported."
+    }
+  }
+]

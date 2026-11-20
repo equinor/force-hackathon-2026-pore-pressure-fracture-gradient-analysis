@@ -1,0 +1,27 @@
+{
+ "well": "30/7-1",
+ "depth_reference": "TVD MSL (m) from minimum curvature; md_rkb = measured depth below RKB",
+ "kb_above_msl_m": 22.9,
+ "water_depth_m": 109.0,
+ "survey_source": "assumed vertical (no parseable survey)",
+ "tops_source": "Sodir Factpages wellbore 384",
+ "tops": [
+  {
+   "unit": "NORDLAND GP",
+   "level": "GROUP",
+   "md_rkb": 132.0,
+   "tvd_rkb": 132.0,
+   "tvd_msl": 109.1,
+   "first_occurrence": true
+  },
+  {
+   "unit": "UTSIRA FM",
+   "level": "FORMATION",
+   "md_rkb": 280.0,
+   "tvd_rkb": 280.0,
+   "tvd_msl": 257.1,
+   "first_occurrence": true
+  }
+ ],
+ "curves": null
+}

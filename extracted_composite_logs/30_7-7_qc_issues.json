@@ -1,0 +1,50 @@
+[
+  {
+    "issue": {
+      "name": "Enlarged hole (caliper)",
+      "description": "47.8% of open-hole density samples have caliper > bit size + 1.5 in (RHOB unreliable). 46 intervals >= 1 m; largest (TVD MSL): 756-1197 m (max 4.52 in over bit); 2655-3016 m (max 7.94 in over bit); 1303-1604 m (max 4.53 in over bit); 2384-2504 m (max 4.51 in over bit). Bit size comes from the Factpages hole-section table. Flagged samples are nulled in density_rhob_qc."
+    }
+  },
+  {
+    "issue": {
+      "name": "Large density correction",
+      "description": "6.1% of open-hole density samples have |DRHO| > 0.1 g/cm3 (poor pad contact / mudcake); 55.1% of them coincide with caliper washouts. Largest (TVD MSL): 4472-4497 m (max 0.25 g/cm3); 811-831 m (max 0.14 g/cm3); 1076-1094 m (max 0.17 g/cm3); 1060-1073 m (max 0.18 g/cm3). Flagged samples are nulled in density_rhob_qc."
+    }
+  },
+  {
+    "issue": {
+      "name": "Density out of physical range",
+      "description": "291 samples outside 1.4-3.1 g/cm3; removed from density_rhob_qc."
+    }
+  },
+  {
+    "issue": {
+      "name": "Density without correction curve",
+      "description": "RHOB is present but DRHO is missing over 11.9% of the open-hole density samples (TVD MSL: 2653-3150 m); density quality there rests on the caliper only."
+    }
+  },
+  {
+    "issue": {
+      "name": "Sonic cycle skips / out-of-range / flat-line",
+      "description": "228 spike samples (cycle skips), 810 outside 40-240 us/ft and 2352 flat-line or steel arrival samples (9.0% of open-hole sonic); removed from sonic_dt_qc. Flat/steel intervals (TVD MSL): 614-735 m; 1063-1128 m; 738-790 m; 828-862 m."
+    }
+  },
+  {
+    "issue": {
+      "name": "Sonic in severely enlarged hole",
+      "description": "32.6% of open-hole sonic samples have caliper > bit + 3.0 in (sonic travel time unreliable); removed from sonic_dt_qc."
+    }
+  },
+  {
+    "issue": {
+      "name": "Resistivity flat-line",
+      "description": "858 samples are straight-line (interpolated / non-responding) deep resistivity; removed from resistivity_*_qc. Intervals (TVD MSL): 614-738 m; 4644-4648 m; 3062-3065 m."
+    }
+  },
+  {
+    "issue": {
+      "name": "Survey does not cover the logged interval",
+      "description": "Logs reach 5053 m MD but the survey ends at 5024 m MD; TVD below is extrapolated holding the last inclination."
+    }
+  }
+]
