@@ -1,0 +1,76 @@
+{
+  "issues": [
+    {
+      "issue": {
+        "name": "Hole washout / enlarged borehole (caliper > bit size + 1.5 in)",
+        "description": "8 intervals >=2 m where HCAL exceeds bit size by >1.5 in (12.25 in hole to 1700 m, 8.5 in below); 11% of the valid density interval. Largest: 1030-1042 m; 1046-1083 m; 1441-1485 m; 1565-1579 m; 1631-1688 m. In 1051-1080 m caliper reaches 15.3 in and HRHO drops to 1.50 g/cm3 (DRHO down to -0.116). Density, neutron porosity and sonic are unreliable in these intervals; do not use them for pore-pressure/overburden calibration without editing."
+      }
+    },
+    {
+      "issue": {
+        "name": "Density correction (DRHO) exceeds +/-0.10 g/cm3",
+        "description": "|HDRH| > 0.10 g/cm3 at 1001-1002 m; 1064-1069 m; 1683-1696 m; 2178-2178 m; 2217-2218 m; 2235-2235 m; 2246-2246 m; 2269-2269 m; 2289-2289 m; 2329-2330 m; 2347-2348 m; 2357-2363 m; +2 more (min -0.270). Intervals at 1688-1693 m (immediately above/at the 9 5/8 in shoe at 1690 m with caliper 10.7-12.4 in) and 1067 m (washout) show the largest corrections; HRHO is under-read there. Values beyond +/-0.10 indicate poor pad contact/mudcake and the bulk density should be flagged or replaced."
+      }
+    },
+    {
+      "issue": {
+        "name": "Persistent positive density correction in in-gauge hole",
+        "description": "HDRH between +0.05 and +0.125 g/cm3 over 37 intervals (90% of them within 2045-2564 m, Rogaland/Shetland Gp) while caliper is in gauge (7.9-8.7 in vs 8.5 in bit). Suggests heavy-mud/barite or mudcake effects rather than hole geometry; the density is applying large corrections (>0.05) and carries higher uncertainty."
+      }
+    },
+    {
+      "issue": {
+        "name": "Density correction saturated at TD",
+        "description": "HDRH is pinned at about -0.50 g/cm3 from 2588.9 to 2594.8 m (bottom of density run; HRHO ~1.99 g/cm3). This is a tool-limit/bottom-hole artifact and the density in this interval is invalid."
+      }
+    },
+    {
+      "issue": {
+        "name": "Open-hole logs start inside 13 3/8 in casing",
+        "description": "HRHO/HRD/HCAL begin at 996.2 m, 6 m above the 13 3/8 in casing shoe at 1002 m. At 1000.4-1001.6 m HRD spikes to 1944 ohm.m and HDRH reaches -0.27 g/cm3 (casing steel effect). Exclude data above ~1002 m."
+      }
+    },
+    {
+      "issue": {
+        "name": "Log depths extend below driller's TD",
+        "description": "Curves (GR, sonic, caliper, HRD/HRM) continue to 2609.0 m while the Sodir driller's TD is 2591 m MD (+18 m); density/neutron end at 2594.7 m (+4 m). Indicates a logger-vs-driller depth difference or extrapolated/padded data (HRD and HRM are perfectly linear over 2587-2600 m). Sodir tops are driller's depths; the Frigg top (1748 m) coincides with the resistivity/GR change in the logs, so no large shift is evident, but a few-metre logger-vs-driller offset cannot be excluded."
+      }
+    },
+    {
+      "issue": {
+        "name": "Hybrid resistivity curves are duplicates of IES curves; DLL not merged",
+        "description": "HRD == ILD (max abs diff 0) and HRM == SN (max abs diff 0) over the full 997-2604 m, so 'deep/medium' are induction and short-normal curves from the IES run. The dual-laterolog run (LLD/LLS/MSFL, 1681-2084 m) is not merged: HRD/LLD median ratio = 0.70 there, and HRS (shallow) exists only in 1681-2084 m. Resistivity measurement type and depth of investigation change with depth."
+      }
+    },
+    {
+      "issue": {
+        "name": "Shallow resistivity (HRS/MSFL) starts with stuck low values",
+        "description": "HRS is 0.198-0.205 ohm.m (almost constant) at 1681.0-1686.3 m before the DLL run's other curves start; treat as padding/tool-not-in-hole. Elsewhere HRS differs from MSFL (not a copy), so depth alignment of the merged curve is uncertain."
+      }
+    },
+    {
+      "issue": {
+        "name": "Sonic reads steel casing and is flat-lined/interpolated in 405-920 m",
+        "description": "405-480 m: HDT is ~57 us/ft, the steel-casing arrival (20 in casing shoe at 482 m), not formation. 482-920 m: HDT is sampled every 0.15 m but is perfectly straight-line over 405-422 m; 457-467 m; 469-479 m; 482-617 m; 619-632 m; 633-645 m; 686-716 m; 725-746 m (482-617 m = 135 m long) and plateaus at ~156 us/ft (5-95%: 136-157 us/ft) while raw DT varies 150-190 us/ft, i.e. HDT is clamped/interpolated. Real vertical resolution is metres to tens of metres, not 0.15 m; no caliper or density exist above 996 m to qualify the section. Use for compaction trends only."
+      }
+    },
+    {
+      "issue": {
+        "name": "Hybrid sonic (HDT) differs from raw sonic (DT)",
+        "description": "HDT differs from DT by up to 104 us/ft (median abs 1.2); only 3.5% of samples are identical. Raw DT ranges 40-197 us/ft versus HDT 48-163; HDT is an edited/despiked composite. Edits are not documented in the file."
+      }
+    },
+    {
+      "issue": {
+        "name": "Caliper reads under bit size in 12 1/4 in section",
+        "description": "HCAL median 11.58 in versus 12.25 in bit over 1085-1630 m (439 m of hole). Mudcake build-up/caliper calibration offset; washout screening used the nominal bit size so washouts may be under-estimated by ~0.5 in."
+      }
+    },
+    {
+      "issue": {
+        "name": "Neutron porosity (HPHI) outside physical range in shallow section",
+        "description": "HPHI covers 480-2595 m with values up to 75 p.u. (>60 p.u. at 482-499 m) and a negative value (-0.86 p.u.) at 1040 m; there is no caliper or density to validate it."
+      }
+    }
+  ]
+}

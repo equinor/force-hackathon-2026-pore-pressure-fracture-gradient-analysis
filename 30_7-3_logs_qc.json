@@ -1,0 +1,74 @@
+[
+  {
+    "issue": {
+      "name": "No density log",
+      "description": "RHOB is not recorded (tools: BHC/ISF/GR/SP/CALI). Density track is a Gardner estimate from sonic."
+    }
+  },
+  {
+    "issue": {
+      "name": "No density correction",
+      "description": "DRHO is not recorded, so density quality cannot be assessed; only the caliper is available."
+    }
+  },
+  {
+    "issue": {
+      "name": "Caliper missing",
+      "description": "CALI null at MD 115-2500 m and 3600-3950 m (no caliper in ISF/BHC/GR-4). Washouts cannot be excluded."
+    }
+  },
+  {
+    "issue": {
+      "name": "Caliper in gauge 2550-3550 m",
+      "description": "CALI 11.63-12.01 in for a 12 1/4 in bit: no washout at the sampled points; 50 m sampling can miss thin washouts."
+    }
+  },
+  {
+    "issue": {
+      "name": "Data above seabed",
+      "description": "Samples at 115.05/115.20 m MD lie above seabed (123.5 m MD); GR = -0.157 is non-physical, DT ~60 us/ft."
+    }
+  },
+  {
+    "issue": {
+      "name": "Cased-hole sonic/GR 115-160 m",
+      "description": "DT 56-60 us/ft is the steel/casing arrival; GR attenuated in the 30 in conductor (shoe 159 m)."
+    }
+  },
+  {
+    "issue": {
+      "name": "Sonic spikes / cycle skipping",
+      "description": "DT 203.7 (700 m), 188.4 (1600 m), 202.4 (1750 m) us/ft; UT mode above 1600 m; DT gap 3774-3780 m. HDT is the edited curve."
+    }
+  },
+  {
+    "issue": {
+      "name": "Anomaly near 3650 m",
+      "description": "DT 98 us/ft and ILD 1.4 ohm.m vs ~77/3.2 above and below, no caliper; coincides with Blodoks Fm (3633-3665 m MD)."
+    }
+  },
+  {
+    "issue": {
+      "name": "Duplicate resistivity curves",
+      "description": "HRD = ILD and HRM = SFL in all samples (copies, not independent)."
+    }
+  },
+  {
+    "issue": {
+      "name": "SP normalised",
+      "description": "SP normalised to 0-100 mV and shifted at 930, 1606, 1632, 2649, 3569 m: not quantitative."
+    }
+  },
+  {
+    "issue": {
+      "name": "Merged runs",
+      "description": "Artificial merge points: GR at 2640 m, DT at 683 m; resolution/tool response changes across 5 runs."
+    }
+  },
+  {
+    "issue": {
+      "name": "Survey coverage",
+      "description": "Deviation survey covers 122.4-3954 m MD; TVD above 122.4 m assumed vertical, none below 3954 m (TD 4044 m)."
+    }
+  }
+]
